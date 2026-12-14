@@ -467,6 +467,89 @@ details.ref .mini .scn{border:2.5px solid var(--edge)}
 .rq-a .btn{margin-top:4px}
 .mm .btn,.fz .btn{margin-top:4px}
 .bb-b,.pbc,.lgb,.kpb{flex:none}
+/* ---------- this week's homework ---------- */
+.hwban{display:flex;gap:16px;align-items:center;width:100%;text-align:left;margin-top:24px;padding:16px 18px;
+  background:linear-gradient(120deg,#FFE7A8,#FFD3BE 60%,#E8DDFB);color:#14221E;position:relative;overflow:hidden}
+.hwban::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);
+  transform:translateX(-110%);animation:hwShine 4.5s ease-in-out 1s infinite;pointer-events:none}
+@keyframes hwShine{0%{transform:translateX(-110%)}35%,100%{transform:translateX(110%)}}
+.hwban .art{flex:none;width:92px;height:92px}
+.hwban .art svg{width:100%;height:100%;animation:bob 3.2s ease-in-out infinite}
+.hwban .tx{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hwban .nm{font-family:var(--ff-d);font-weight:800;font-size:clamp(24px,5.4vw,30px);line-height:1.05}
+.hwban .tg{font-size:17px;line-height:1.3;color:#33413B}
+.hwban .alert{display:inline-block;align-self:flex-start;background:#14221E;color:#FFE7A8;font-weight:700;font-size:15px;padding:4px 12px;border-radius:99px;animation:hwPulse 1.8s ease-in-out infinite}
+@keyframes hwPulse{50%{transform:scale(1.06)}}
+.hwhub .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hwchip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:2px solid var(--edge);background:var(--card);font-size:16px;font-weight:700}
+.hwchip.hot{background:#FFE7A8;color:#14221E;animation:hwPulse 1.8s ease-in-out infinite}
+.hwgrp{margin-top:26px;padding:18px}
+.hwgrp h3{font-family:var(--ff-d);font-size:clamp(24px,5vw,30px);margin:0;color:var(--nums)}
+.hwgrp .sub{margin:4px 0 0;color:var(--ink2);font-size:16px}
+.hwgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+.hwm{display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--card);border:3px solid var(--edge);border-radius:20px;box-shadow:0 5px 0 var(--sh);position:relative;
+  animation:tileIn .5s cubic-bezier(.16,1,.3,1) backwards;animation-delay:calc(var(--i,0)*70ms)}
+.hwm .art{height:92px;display:flex;justify-content:center}
+.hwm .art svg{height:100%;width:auto;max-width:100%}
+.hwm h4{font-family:var(--ff-d);font-size:22px;line-height:1.15;margin:4px 0 0}
+.hwm .ref{font-size:15px;color:var(--ink2);line-height:1.3}
+.hwm .st8{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:15px;color:var(--ink3)}
+.hwm .st8 .ok{color:var(--explain);font-weight:700}
+.hwm .bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.hwm .bt .btn{flex:1 1 auto}
+.hwm .rib{position:absolute;top:-12px;right:12px;background:var(--star);color:#14221E;font-family:var(--ff-d);font-weight:800;font-size:15px;padding:4px 12px;border-radius:99px;border:2px solid #14221E}
+.hwm.quiz{border-color:#C98A00;box-shadow:0 5px 0 #C98A00}
+/* figures */
+.hwsvg text{font-family:"Bricolage Grotesque",ui-rounded,system-ui,sans-serif}
+.hwa{transform-box:fill-box;transform-origin:center;animation:hwPop .45s cubic-bezier(.34,1.56,.64,1) backwards;animation-delay:var(--d,0s)}
+@keyframes hwPop{from{transform:scale(0);opacity:0}}
+.hwf{animation:hwFade .6s ease-out backwards;animation-delay:var(--d,0s)}
+@keyframes hwFade{from{opacity:0}}
+.hwr{animation:hwRise .6s cubic-bezier(.16,1,.3,1) backwards;animation-delay:var(--d,0s)}
+@keyframes hwRise{from{opacity:0;transform:translateY(18px)}}
+.hwdn{animation:hwDrop .6s cubic-bezier(.34,1.4,.64,1) backwards;animation-delay:var(--d,0s)}
+@keyframes hwDrop{from{opacity:0;transform:translateY(-40px)}}
+.hwsl{animation:hwSlide 1s cubic-bezier(.16,1,.3,1) backwards;animation-delay:var(--d,0s)}
+@keyframes hwSlide{from{transform:translateX(var(--sx,-20px))}}
+.hwin{animation:hwIn 1.6s cubic-bezier(.16,1,.3,1) backwards;animation-delay:var(--d,0s)}
+@keyframes hwIn{from{transform:translateX(-420px)}}
+.hwup{animation:hwUp 1.4s cubic-bezier(.45,0,.2,1) backwards;animation-delay:var(--d,0s)}
+@keyframes hwUp{from{transform:translateY(var(--sy,60px))}}
+.hwdr{stroke-dasharray:100;animation:hwDraw .8s ease-out backwards;animation-delay:var(--d,0s)}
+@keyframes hwDraw{from{stroke-dashoffset:100}}
+.hwwig{transform-box:fill-box;transform-origin:50% 0;animation:hwWig 1.2s ease-in-out 3;animation-delay:var(--d,0s)}
+@keyframes hwWig{50%{transform:rotate(7deg)}}
+.hwglow{transform-box:fill-box;transform-origin:center;animation:hwGlow 1.4s ease-in-out 4;animation-delay:var(--d,0s)}
+@keyframes hwGlow{50%{transform:scale(1.12)}}
+.hwchomp{transform-box:fill-box;transform-origin:100% 50%;animation:hwChomp 1s ease-in-out 3;animation-delay:var(--d,0s)}
+@keyframes hwChomp{50%{transform:scaleY(.35)}}
+.hwspin{animation:hwSpin 4s steps(10) infinite}
+@keyframes hwSpin{to{transform:translateY(-400px)}}
+.hwbob{animation:bob 3s ease-in-out infinite}
+/* fill the blanks */
+.hwbl{display:flex;flex-direction:column;gap:12px;align-items:center;margin:6px 0 16px;font-family:var(--ff-d);font-weight:700;font-size:clamp(22px,5vw,28px);font-variant-numeric:tabular-nums}
+.hwbl-l{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;line-height:1.2}
+.hwslot{min-width:74px;min-height:58px;padding:4px 10px;border-radius:14px;border:3px dashed var(--ink3);background:var(--sunk);color:var(--ink);
+  font-family:var(--ff-d);font-weight:800;font-size:clamp(24px,5.4vw,30px);touch-action:manipulation}
+.hwslot.on{border-style:solid;border-color:var(--nums);background:var(--nums-w);box-shadow:0 0 0 4px color-mix(in srgb,var(--nums) 30%,transparent)}
+.hwslot.ok{border-style:solid;border-color:var(--explain);background:var(--explain-w)}
+.hwslot.shown{border-style:solid;border-color:var(--build);background:var(--build-w)}
+.hwslot.empty-hint{animation:hwPulse .5s ease-in-out 2}
+.kpb.nx{background:var(--nums-w);font-size:20px}
+.hwkgo{width:100%;margin-top:12px}
+.hwcmp{display:block;text-align:center;font-size:clamp(34px,8vw,46px);font-weight:800;margin-top:10px;font-variant-numeric:tabular-nums}
+.hwcmp i{display:inline-block;width:1.15em;height:1.15em;border:3px solid var(--ink);border-radius:50%;vertical-align:middle;margin:0 .3em}
+.mc.c3{grid-template-columns:1fr 1fr 1fr}
+.mc.c3 .mco{text-align:center;font-family:var(--ff-d);font-weight:800;font-size:34px}
+.hwcol{display:inline-grid;gap:2px;font-family:var(--ff-d);font-weight:800;font-size:clamp(30px,7vw,40px);font-variant-numeric:tabular-nums;
+  padding:10px 22px;border:3px solid var(--edge);border-radius:16px;background:var(--card);line-height:1.15}
+.hwcol div{display:flex;justify-content:flex-end;gap:.25em}
+.hwcol span{width:.75em;text-align:center}
+.hwcol .ln{border-top:4px solid var(--ink);margin-top:4px;height:0}
+.hwcolw{text-align:center}
+.hwkey table{width:100%}
+.hwkey td{vertical-align:top}
+.hwkey .q{white-space:nowrap;font-weight:700}
 </style>
 
 <style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
@@ -2283,6 +2366,598 @@ defMod({id:"e-why",station:"explain",t:"Why Does It?",d:"Find the reason behind 
   return shuf(pool).slice(0,n).map(function(t){return mcQ(esc(t[1]),esc(t[2][0]),t[2].slice(1).map(esc),{why:esc(t[3]),hint:'Think about what is really happening, step by step.',key:t[1],chk:{k:'why',q:t[1]}});});
 }});
 
+/* ---------- THIS WEEK'S HOMEWORK ----------
+   Each week the school homework becomes a set of "missions". A mission has an animated
+   picture lesson (Learn it) and an adaptive practice round (Practice). Practice uses
+   twin problems: the same kind of problem as the sheet, with different numbers, so he
+   still does the real sheet himself. Finishing a mission round earns the Numbers star. */
+var HW={
+  title:"This Week's Homework",dates:"Dec 14 to Jan 4",due:"2027-01-04",
+  quiz:{d:"2026-12-15",t:"Greek Math quiz: ×2 and ×4"},
+  groups:[
+   {id:"greek",name:"Greek Math",sub:"Ελληνικά Μαθηματικά · times tables · blue folder, due Mon Jan 4",mods:["hw-quiz24","hw-x8","hw-split4","hw-split8"]},
+   {id:"amer",name:"American Math",sub:"Performance Tasks 1 to 4 · green folder, due after Winter Break",mods:["hw-apt","hw-zoo","hw-market","hw-subway"]}]
+};
+var HWL=false;
+var HWREF={"hw-quiz24":"Quiz Tuesday Dec 15","hw-x8":"Άσκηση 1 · Η προπαίδεια του 8","hw-split4":"Άσκηση 2 · split the 4","hw-split8":"Άσκηση 3 · split the 8",
+  "hw-apt":"Task 1 · Monday","hw-zoo":"Task 2 · Tuesday","hw-market":"Task 3 · Wednesday","hw-subway":"Task 4 · Thursday"};
+
+/* drawing helpers: every figure has its own cream card so it reads in light and dark */
+var HC="#14221E";
+function hS(w,h,inner,alt){return '<svg viewBox="0 0 '+w+' '+h+'" class="scn hwsvg" role="img" aria-label="'+esc(alt||'picture')+'"><rect width="'+w+'" height="'+h+'" rx="16" fill="#FFF8EC"/>'+inner+'</svg>';}
+function hA(cls,d,inner,ex){return '<g class="'+cls+'" style="--d:'+(+d).toFixed(2)+'s'+(ex?';'+ex:'')+'">'+inner+'</g>';}
+function hT(x,y,s,txt,o){o=o||{};return '<text x="'+x+'" y="'+y+'" font-size="'+s+'" text-anchor="'+(o.a||'middle')+'" font-weight="'+(o.w||800)+'" fill="'+(o.c||HC)+'">'+txt+'</text>';}
+function hM(x,y){return '<g transform="translate('+x+' '+y+')">';}
+/* a dot array; split = column where the second colour starts (slides apart); minus = columns crossed out on the right */
+function hArr(rows,cols,o){
+  o=o||{};var sp=o.sp||(cols>8||rows>8?17:(cols<=5&&rows<=5?30:22)),r=sp*0.36,gap=o.split?22:0,W=Math.max(o.minW||360,cols*sp+gap+40),top=o.lab?46:14,H=rows*sp+top+(o.lab2?50:18),
+      x0=(W-(cols*sp+gap))/2,L='',Rr='',X='',i,j,last=0;
+  for(i=0;i<rows;i++)for(j=0;j<cols;j++){
+    var isR=!!o.split&&j>=o.split,cx=x0+j*sp+sp/2,cy=top+i*sp+sp/2,dl=(i*0.07+j*0.015);last=Math.max(last,dl);
+    var dot=hA('hwa',dl,'<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+(isR?(o.c2||'#F28B6B'):(o.c1||'#6EB6F0'))+'" '+K(1.6,HC)+'/>');
+    if(isR)Rr+=dot;else L+=dot;
+  }
+  var t=last+0.5,out=L;
+  if(o.split)out+=hM(gap,0)+hA('hwsl',t,Rr,'--sx:-'+gap+'px')+'</g>';
+  if(o.minus){for(j=cols-o.minus;j<cols;j++){var cx2=x0+j*sp+sp/2;
+      X+='<rect x="'+(cx2-sp/2+1)+'" y="'+(top-4)+'" width="'+(sp-2)+'" height="'+(rows*sp+8)+'" rx="8" fill="#FFF8EC" opacity=".72"/>'+
+        '<path d="M'+(cx2-sp/2+3)+' '+(top-2)+'L'+(cx2+sp/2-3)+' '+(top+rows*sp+2)+'" pathLength="100" class="hwdr" style="--d:'+(t+0.3).toFixed(2)+'s" stroke="#E0452B" stroke-width="4" stroke-linecap="round" fill="none"/>';}
+    out+=hA('hwf',t,X);}
+  if(o.lab)out+=hA('hwr',t+0.5,hT(W/2,30,22,o.lab));
+  if(o.lab2){var y2=top+rows*sp+36;
+    if(o.split)out+=hA('hwr',t+0.9,'<text x="'+(W/2)+'" y="'+y2+'" font-size="21" text-anchor="middle" font-weight="800"><tspan fill="#2F63B5">'+o.lab2[0]+'</tspan><tspan fill="'+HC+'">  and  </tspan><tspan fill="#C2412A">'+o.lab2[1]+'</tspan></text>');
+    else out+=hA('hwr',t+0.9,hT(W/2,y2,22,o.lab2[0]));}
+  return hS(W,H,out,o.alt||rows+' rows of '+cols+' dots');
+}
+/* a number line with hops drawn one after another */
+function hLine(a,b,hops,o){
+  o=o||{};var W=400,H=190,y=H-46,sx=function(v){return 22+(v-a)*(356/(b-a));},out='',v,st=o.step||((b-a)<=24?1:(b-a)<=60?5:10);
+  out+='<path d="M14 '+y+'H386" '+K(3,HC)+' fill="none"/><path d="M380 '+(y-6)+'l7 6-7 6M20 '+(y-6)+'l-7 6 7 6" '+K(3,HC)+' fill="none"/>';
+  for(v=a;v<=b;v++){var big=v%(st*((b-a)<=24?5:2))===0||v===a||v===b,show=(b-a)<=24||v%st===0||v===a||v===b;
+    out+='<path d="M'+sx(v).toFixed(1)+' '+(y-(big?9:6))+'v'+(big?18:12)+'" '+K(big?2.4:1.6,HC)+'/>';
+    var dense=(b-a)>14&&(b-a)<=24;
+    if(show&&((b-a)<=24?true:v%(st)===0))out+=hT(sx(v).toFixed(1),y+(dense&&(v-a)%2?40:26),dense?13:14,v,{w:700});}
+  (hops||[]).forEach(function(h,i){
+    var x1=sx(h[0]),x2=sx(h[1]),mid=(x1+x2)/2,hh=Math.min(64,22+Math.abs(x2-x1)*0.45),d=0.3+i*0.7;
+    out+='<path d="M'+x1.toFixed(1)+' '+(y-4)+'Q'+mid.toFixed(1)+' '+(y-4-hh*2)+' '+x2.toFixed(1)+' '+(y-4)+'" pathLength="100" class="hwdr" style="--d:'+d.toFixed(2)+'s" stroke="'+(h[3]||'#7446AE')+'" stroke-width="4" fill="none" stroke-linecap="round"/>'+
+      hA('hwa',d+0.6,'<circle cx="'+x2.toFixed(1)+'" cy="'+(y-4)+'" r="6" fill="'+(h[3]||'#7446AE')+'"/>')+
+      (h[2]?hA('hwa',d+0.6,'<rect x="'+(mid-24).toFixed(1)+'" y="'+(y-hh-30).toFixed(1)+'" width="48" height="26" rx="13" fill="#fff" '+K(2,h[3]||'#7446AE')+'/>'+hT(mid.toFixed(1),(y-hh-11).toFixed(1),17,h[2],{c:h[3]||'#7446AE'})):'');
+  });
+  if(o.start!==undefined)out+=hA('hwa',0.1,'<circle cx="'+sx(o.start).toFixed(1)+'" cy="'+(y-4)+'" r="9" fill="#6FCB9C" '+K(2.4,HC)+'/>');
+  return hS(W,H,out,o.alt||'a number line from '+a+' to '+b);
+}
+/* place-value blocks that drop in */
+function hBlocks(h,t,u,d0){var s=blocksSvg(h,t,u);return '<div class="hwr" style="--d:'+(d0||0)+'s">'+s+'</div>';}
+/* a column sum, written the way it is on paper; steps reveal one after another */
+function hColumn(a,b,op,show){
+  var res=op==='+'?a+b:a-b,da=String(a).split(''),db=String(b).split(''),dr=String(res).split(''),w=Math.max(da.length,db.length,dr.length);
+  function row(ds,sign){var c=[],i;for(i=0;i<w-ds.length;i++)c.push('');c=c.concat(ds);return '<div><span>'+(sign||'')+'</span>'+c.map(function(x){return '<span>'+x+'</span>';}).join('')+'</div>';}
+  return '<div class="hwcolw"><div class="hwcol">'+row(da)+row(db,op==='+'?'+':'−')+'<div class="ln"></div>'+(show?row(dr):'<div><span></span>'+Array.apply(null,Array(w)).map(function(){return '<span>?</span>';}).join('')+'</div>')+'</div></div>';
+}
+function hColAnim(a,b,op){
+  /* an animated column sum or difference with the regrouping shown */
+  var W=400,H=230,xs=[250,300,350],out='',res=op==='+'?a+b:a-b;
+  function dg(n){return [Math.floor(n/100),Math.floor(n/10)%10,n%10];}
+  var A=dg(a),B=dg(b),Rz=dg(res),i;
+  for(i=0;i<3;i++){out+=hT(xs[i],84,44,A[i])+hT(xs[i],134,44,B[i]);}
+  out+=hT(190,134,44,op==='+'?'+':'−')+'<path d="M170 148H380" '+K(5,HC)+'/>';
+  out+=hT(xs[0],18,15,'H',{c:'#7446AE'})+hT(xs[1],18,15,'T',{c:'#7446AE'})+hT(xs[2],18,15,'O',{c:'#7446AE'});
+  var d=0.6,notes=[];
+  if(op==='+'){var carry=0,col;
+    for(col=2;col>=0;col--){var s=A[col]+B[col]+carry;var nc=s>=10?1:0;
+      if(nc&&col>0)out+=hA('hwdn',d+0.3,hT(xs[col-1],42,22,'1',{c:'#E0452B'}));
+      out+=hA('hwr',d,'<rect x="'+(xs[col]-22)+'" y="156" width="44" height="54" rx="10" fill="#EDE3F8"/>'+hT(xs[col],200,44,Rz[col],{c:'#7446AE'}));
+      notes.push(s);carry=nc;d+=1.1;}
+  }else{var bor=A.slice(),c2;
+    for(c2=2;c2>=0;c2--){
+      if(bor[c2]<B[c2]&&c2>0){
+        out+=hA('hwf',d,'<path d="M'+(xs[c2-1]-16)+' 78L'+(xs[c2-1]+16)+' 50" stroke="#E0452B" stroke-width="4"/>'+hT(xs[c2-1]+2,42,20,bor[c2-1]-1,{c:'#E0452B'}))+
+          hA('hwf',d+0.4,'<path d="M'+(xs[c2]-16)+' 78L'+(xs[c2]+16)+' 50" stroke="#E0452B" stroke-width="4"/>'+hT(xs[c2]+4,42,20,bor[c2]+10,{c:'#E0452B'}));
+        bor[c2-1]-=1;bor[c2]+=10;d+=0.9;}
+      out+=hA('hwr',d,'<rect x="'+(xs[c2]-22)+'" y="156" width="44" height="54" rx="10" fill="#EDE3F8"/>'+hT(xs[c2],200,44,Rz[c2],{c:'#7446AE'}));d+=1.0;}
+  }
+  out+=hA('hwa',d+0.2,'<circle cx="80" cy="120" r="44" fill="#FFD84A" '+K(3,HC)+'/>'+hT(80,132,34,res));
+  return hS(W,H,out,a+' '+(op==='+'?'plus':'minus')+' '+b+' equals '+res);
+}
+/* little characters */
+function hOcto(x,y,c,d){
+  var legs='',i;for(i=0;i<8;i++){var lx=-28+i*8;legs+='<path d="M'+lx+' 8q'+(i%2?-6:6)+' 16 '+(i<4?-4:4)+' 30" stroke="'+c+'" stroke-width="5.5" stroke-linecap="round" fill="none"/>';}
+  return hM(x,y)+hA('hwa',d||0,hA('hwwig',(d||0)+0.6,legs)+'<ellipse cx="0" cy="-6" rx="30" ry="24" fill="'+c+'" '+K(2.4,HC)+'/><circle cx="-10" cy="-8" r="5" fill="#fff" '+K(1.6,HC)+'/><circle cx="10" cy="-8" r="5" fill="#fff" '+K(1.6,HC)+'/><circle cx="-9" cy="-7" r="2.2" fill="'+HC+'"/><circle cx="11" cy="-7" r="2.2" fill="'+HC+'"/><path d="M-6 4q6 5 12 0" '+K(2,HC)+' fill="none"/>')+'</g>';
+}
+function hBear(x,y,c,d){return hM(x,y)+hA('hwa',d||0,'<circle cx="-12" cy="-14" r="7" fill="'+c+'" '+K(2,HC)+'/><circle cx="12" cy="-14" r="7" fill="'+c+'" '+K(2,HC)+'/><circle cx="0" cy="0" r="17" fill="'+c+'" '+K(2.2,HC)+'/><ellipse cx="0" cy="6" rx="7" ry="5" fill="#F3E3C8" '+K(1.4,HC)+'/><circle cx="0" cy="4" r="2.2" fill="'+HC+'"/><circle cx="-6" cy="-4" r="2" fill="'+HC+'"/><circle cx="6" cy="-4" r="2" fill="'+HC+'"/>')+'</g>';}
+function hMonkey(x,y,d,glow){return hM(x,y)+hA('hwa',d||0,(glow?hA('hwglow',(d||0)+0.6,'<circle r="21" fill="#FFD84A" opacity=".7"/>'):'')+'<circle cx="-15" cy="0" r="6" fill="#C99A6B" '+K(2,HC)+'/><circle cx="15" cy="0" r="6" fill="#C99A6B" '+K(2,HC)+'/><circle r="14" fill="#8A6A45" '+K(2.2,HC)+'/><ellipse cx="0" cy="3" rx="9" ry="8" fill="#E8C9A0"/><circle cx="-4" cy="-2" r="1.8" fill="'+HC+'"/><circle cx="4" cy="-2" r="1.8" fill="'+HC+'"/><path d="M-3 6q3 2 6 0" '+K(1.4,HC)+' fill="none"/>')+'</g>';}
+function hClover(x,y,d){return hM(x,y)+hA('hwa',d||0,'<path d="M0 10q4 14 -4 24" stroke="#3E9B6E" stroke-width="4" fill="none"/>'+[[0,-11],[11,0],[0,11],[-11,0]].map(function(p){return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="10" fill="#6FCB9C" '+K(2,HC)+'/>';}).join('')+'<circle r="3.4" fill="#3E9B6E"/>')+'</g>';}
+function hSock(x,y,c,d){return hM(x,y)+hA('hwa',d||0,'<path d="M-14 -22h14v24q0 8 8 8h6q8 0 8 8 0 8-8 8h-18q-10 0-10-10z" fill="'+c+'" '+K(2,HC)+'/><path d="M12 -22h14v24q0 8 8 8" fill="none"/>'+'<g transform="translate(26 0)"><path d="M-14 -22h14v24q0 8 8 8h6q8 0 8 8 0 8-8 8h-18q-10 0-10-10z" fill="'+c+'" '+K(2,HC)+'/></g>')+'</g>';}
+function hBasket(x,y,n,c,d,glow){return hM(x,y)+hA('hwa',d||0,(glow?hA('hwglow',(d||0)+0.8,'<ellipse cx="0" cy="0" rx="62" ry="46" fill="#FFD84A" opacity=".55"/>'):'')+
+  '<circle cx="-18" cy="-14" r="11" fill="'+c+'" '+K(2,HC)+'/><circle cx="2" cy="-18" r="11" fill="'+c+'" '+K(2,HC)+'/><circle cx="20" cy="-13" r="11" fill="'+c+'" '+K(2,HC)+'/>'+
+  '<path d="M-44 -6h88l-12 42h-64z" fill="#C99A6B" '+K(2.4,HC)+'/><path d="M-36 8h72M-32 22h64" stroke="#8A6A45" stroke-width="2"/>'+hT(0,26,24,n))+'</g>';}
+function hJar(x,y,n,c,d){return hM(x,y)+hA('hwdn',d||0,'<rect x="-20" y="-34" width="40" height="10" rx="3" fill="#8A6A45" '+K(2,HC)+'/><rect x="-24" y="-24" width="48" height="56" rx="10" fill="'+c+'" '+K(2.4,HC)+'/><rect x="-16" y="-6" width="32" height="22" rx="5" fill="#fff" '+K(1.6,HC)+'/>'+hT(0,11,17,n))+'</g>';}
+function hTrainCar(x,y,n,c){var w='';for(var i=0;i<4;i++)w+='<rect x="'+(-48+i*25)+'" y="-26" width="18" height="16" rx="3" fill="#DDF3FF" '+K(1.6,HC)+'/>';
+  return hM(x,y)+'<rect x="-56" y="-36" width="112" height="56" rx="10" fill="'+c+'" '+K(2.6,HC)+'/>'+w+'<circle cx="-32" cy="22" r="9" fill="#55635D" '+K(2,HC)+'/><circle cx="32" cy="22" r="9" fill="#55635D" '+K(2,HC)+'/>'+(n!=null?'<rect x="-30" y="-6" width="60" height="22" rx="6" fill="#fff" '+K(1.6,HC)+'/>'+hT(0,11,17,n):'')+'</g>';}
+function hBuilding(x,y,lit,d){
+  var out='<rect x="-80" y="-150" width="160" height="160" rx="6" fill="#F7B955" '+K(3,HC)+'/><path d="M-92 -150h184l-12-18h-160z" fill="#C2412A" '+K(3,HC)+'/>',f,k;
+  for(f=0;f<3;f++)for(k=0;k<4;k++){var on=lit&&lit[f]&&lit[f].indexOf(k)>=0;
+    out+='<rect x="'+(-66+k*34)+'" y="'+(-136+f*44)+'" width="26" height="28" rx="4" fill="'+(on?'#FFE27A':'#BFD8F2')+'" '+K(2,HC)+'/>';}
+  out+='<rect x="-14" y="-18" width="28" height="28" rx="4" fill="#8A6A45" '+K(2,HC)+'/>';
+  return hM(x,y)+hA('hwr',d||0,out)+'</g>';
+}
+function hCard(x,y,w,txt,c,d,fs){return hM(x,y)+hA('hwa',d||0,'<rect x="'+(-w/2)+'" y="-26" width="'+w+'" height="52" rx="14" fill="'+(c||'#fff')+'" '+K(2.6,HC)+'/>'+hT(0,9,fs||24,txt))+'</g>';}
+function hArrow(x1,y,x2,d,c){return '<path d="M'+x1+' '+y+'H'+x2+'m-9 -8l9 8-9 8" pathLength="100" class="hwdr" style="--d:'+d+'s" stroke="'+(c||'#7446AE')+'" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';}
+function hPairs(n,kind,lab){
+  /* n animals in pairs; the leftover one glows */
+  var out='',i,per=Math.ceil(n/2),sp=Math.min(56,330/per),x0=200-(per-1)*sp/2;
+  for(i=0;i<n;i++){var col=Math.floor(i/2),row=i%2,x=x0+col*sp,y=62+row*50,lone=n%2===1&&i===n-1;
+    out+=(kind==='bear'?hBear(x,y,'#C99A6B',i*0.12):hMonkey(x,y,i*0.12,lone));}
+  for(i=0;i<Math.floor(n/2);i++){var xx=x0+i*sp;out+=hA('hwf',n*0.12+0.3+i*0.15,'<rect x="'+(xx-24)+'" y="34" width="48" height="104" rx="22" fill="none" stroke="#3E9B6E" stroke-width="3" stroke-dasharray="6 5"/>');}
+  if(lab)out+=hA('hwr',n*0.12+0.9,hT(200,182,22,lab,{c:n%2?'#C2412A':'#3E9B6E'}));
+  return hS(400,200,out,n+' in pairs');
+}
+function hPages(title,pages){return pages.map(function(p,i){return {kind:'read',title:title,page:i+1,pages:pages.length,fig:p[0],prompt:p[1],say:plainText(p[1]),key:title+i};});}
+
+/* fill-the-blanks, just like the worksheet: tap a box, type with the keypad */
+function blanksWidget(lines){
+  return function(box,api){
+    var slots=[],cur=0;
+    var html='<div class="hwbl">'+lines.map(function(ln){return '<div class="hwbl-l">'+ln.map(function(t){
+      if(t&&typeof t==="object"){var i=slots.length;slots.push({a:t.a,v:"",ok:false});return '<button type="button" class="hwslot" data-s="'+i+'" aria-label="Box '+(i+1)+'"></button>';}
+      return '<span>'+t+'</span>';}).join('')+'</div>';}).join('')+'</div>'+
+      '<div class="kp"><div class="kp-grid">'+[7,8,9,4,5,6,1,2,3].map(function(d){return '<button type="button" class="kpb" data-k="'+d+'">'+d+'</button>';}).join('')+
+      '<button type="button" class="kpb fn" data-k="back" aria-label="Delete">&#9003;</button><button type="button" class="kpb" data-k="0">0</button>'+
+      '<button type="button" class="kpb nx" data-k="next" aria-label="Next box">Next &#9656;</button></div>'+
+      '<button type="button" class="btn hwkgo" id="hwGo">Check</button></div>';
+    box.innerHTML=html;
+    var els=[].slice.call(box.querySelectorAll(".hwslot"));
+    function paint(){els.forEach(function(e,i){var s=slots[i];e.textContent=s.v;e.classList.toggle("on",i===cur&&!RS.solved);e.classList.toggle("ok",s.ok);
+      e.setAttribute("aria-label","Box "+(i+1)+(s.v?": "+s.v:": empty"));});}
+    function nextOpen(from){for(var k=1;k<=slots.length;k++){var j=(from+k)%slots.length;if(!slots[j].ok)return j;}return from;}
+    function press(k){
+      if(RS.solved)return;var s=slots[cur];
+      if(k==="back"){if(s.ok)return;s.v=s.v.slice(0,-1);}
+      else if(k==="next"){cur=nextOpen(cur);}
+      else if(k==="go"){
+        var empty=-1;slots.forEach(function(x,i){if(!x.v&&empty<0)empty=i;});
+        if(empty>=0){cur=empty;paint();var e=els[empty];e.classList.remove("empty-hint");void e.offsetWidth;e.classList.add("empty-hint");return;}
+        var all=true;slots.forEach(function(x){if(Number(x.v)===x.a)x.ok=true;else{all=false;x.v="";}});
+        if(!all){for(var i=0;i<slots.length;i++)if(!slots[i].ok){cur=i;break;}}
+        paint();api.check(all);if(all)paint();return;}
+      else{if(s.ok)return;if(s.v.length<4)s.v+=k;}
+      paint();
+    }
+    els.forEach(function(e,i){e.addEventListener("click",function(){if(RS.solved||slots[i].ok)return;cur=i;SFX.pop();paint();});});
+    [].forEach.call(box.querySelectorAll(".kpb"),function(b){b.addEventListener("click",function(){press(b.getAttribute("data-k"));});});
+    document.getElementById("hwGo").addEventListener("click",function(){press("go");});
+    var kh=function(ev){if(RS.solved)return;var t=ev.target&&ev.target.tagName;if(t==="INPUT"||t==="TEXTAREA")return;
+      if(/^[0-9]$/.test(ev.key))press(ev.key);else if(ev.key==="Backspace")press("back");else if(ev.key==="Enter"){ev.preventDefault();press("go");}else if(ev.key===" "||ev.key==="ArrowRight"){ev.preventDefault();press("next");}};
+    document.addEventListener("keydown",kh);kpOff=function(){document.removeEventListener("keydown",kh);};
+    RS.qs[RS.i].reveal=function(){slots.forEach(function(x,i){x.v=String(x.a);els[i].classList.add("shown");});cur=-1;paint();
+      [].forEach.call(box.querySelectorAll(".kpb,#hwGo"),function(b){b.disabled=true;});};
+    paint();
+  };
+}
+function anyNumWidget(pred,example){
+  return function(box,api){
+    box.innerHTML='<div class="kp"><div class="kp-disp" id="kpD" aria-live="polite"><span id="kpV"></span></div><div class="kp-grid">'+
+      [7,8,9,4,5,6,1,2,3].map(function(d){return '<button type="button" class="kpb" data-k="'+d+'">'+d+'</button>';}).join('')+
+      '<button type="button" class="kpb fn" data-k="back" aria-label="Delete">&#9003;</button><button type="button" class="kpb" data-k="0">0</button>'+
+      '<button type="button" class="kpb go" data-k="go" aria-label="Check my answer">Check</button></div></div>';
+    var val="",disp=document.getElementById("kpV");
+    function paint(){disp.textContent=val;document.getElementById("kpD").classList.toggle("empty",!val);}
+    function press(k){if(RS.solved)return;if(k==="back")val=val.slice(0,-1);else if(k==="go"){if(!val)return;var ok=pred(val);if(!ok){val="";paint();}api.check(ok);return;}else if(val.length<4)val+=k;paint();}
+    [].forEach.call(box.querySelectorAll(".kpb"),function(b){b.addEventListener("click",function(){press(b.getAttribute("data-k"));});});
+    var kh=function(ev){if(RS.solved)return;if(/^[0-9]$/.test(ev.key))press(ev.key);else if(ev.key==="Backspace")press("back");else if(ev.key==="Enter")press("go");};
+    document.addEventListener("keydown",kh);kpOff=function(){document.removeEventListener("keydown",kh);};
+    RS.qs[RS.i].reveal=function(){val=String(example);paint();[].forEach.call(box.querySelectorAll(".kpb"),function(b){b.disabled=true;});document.getElementById("kpD").classList.add("shown");};
+    paint();
+  };
+}
+function blanksQ(prompt,lines,more){
+  var ans=lines.map(function(l){return l.map(function(t){return t&&typeof t==="object"?String(t.a):t;}).join('');}).join(' ');
+  var q={kind:'custom',prompt:prompt,build:blanksWidget(lines),answerText:esc(ans).replace(/\s+/g,' '),slotAns:[]};
+  lines.forEach(function(l){l.forEach(function(t){if(t&&typeof t==="object")q.slotAns.push(t.a);});});
+  if(more)for(var k in more)q[k]=more[k];return q;
+}
+function cmpQ(a,b,more){
+  var s=a>b?'>':a<b?'<':'=';
+  var q={kind:'mc',prompt:'Which sign goes in the circle?<span class="hwcmp">'+a+' <i></i> '+b+'</span>',opts:[{t:'>',ok:s==='>'},{t:'<',ok:s==='<'},{t:'=',ok:s==='='}],cols:3,fixed:true,
+    answerText:a+' '+s+' '+b,key:'c'+a+'_'+b,why:a+' '+s+' '+b+'. '+(s==='='?'They are the same number.':'The open mouth always faces the bigger number.'),
+    hint:'Compare the hundreds first. If they are the same, compare the tens, then the ones.'};
+  if(more)for(var k in more)q[k]=more[k];return q;
+}
+var ONESW=["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"],
+    TENSW=["","","twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"];
+function nWords(n){var h=Math.floor(n/100),r=n%100,s=[];if(h)s.push(ONESW[h]+" hundred");if(r){if(r<20)s.push(ONESW[r]);else s.push(TENSW[Math.floor(r/10)]+(r%10?"-"+ONESW[r%10]:""));}return s.join(" ")||"zero";}
+function hwLesson(id){return HWL?HWLESSONS[id]():[];}
+function hwMark(rs){if(HWL){var l=store.get("hwLearned",{});if(!l||typeof l!=="object")l={};l[rs.mod.id]=todayKey();store.set("hwLearned",l);}}
+function factFig(a,f,lvl){return lvl<=2&&a>0?hArr(f,a,{alt:f+' rows of '+a+' dots'}):'';}
+
+/* ---------- the animated lessons ---------- */
+var HWLESSONS={
+ "hw-quiz24":function(){return hPages("Quiz Warm-up: ×2 and ×4",[
+  [hS(400,200,[0,1,2,3,4].map(function(i){return hSock(48+i*72,76,['#6EB6F0','#F28B6B','#6FCB9C','#B796E8','#FFD84A'][i],i*0.35);}).join('')+hA('hwr',2.1,hT(200,170,26,'5 pairs: 5 × 2 = 10')),'five pairs of socks'),
+   '<b>×2 means double.</b> Socks come in pairs. 5 pairs of socks is 5 × 2. Double 5 is <b>10</b>.'],
+  [hArr(3,4,{split:2,lab:'3 × 4',lab2:['3 × 2 = 6','3 × 2 = 6']}),
+   '<b>×4 is double, then double again.</b> 3 × 2 = 6. Double 6 is 12. So <b>3 × 4 = 12</b>. Look: the 4 columns split into two groups of 2.'],
+  [hS(400,200,[0,1,2,3,4,5].map(function(i){return hClover(48+i*62,70,i*0.45)+hA('hwr',i*0.45+0.3,hT(48+i*62,150,24,(i+1)*4,{c:'#3E9B6E'}));}).join(''),'six four-leaf clovers'),
+   'A lucky clover has <b>4 leaves</b>. Count the leaves by 4s: <b>4, 8, 12, 16, 20, 24</b>. So 6 × 4 = 24.'],
+  [hS(400,200,hT(26,38,15,'×',{c:'#7446AE'})+hT(26,92,20,'×2',{c:'#2F63B5'})+hT(26,146,20,'×4',{c:'#C2412A'})+[1,2,3,4,5,6,7,8,9,10].map(function(k,i){var x=70+i*33;
+     return hT(x,38,15,k,{c:'#7446AE'})+hA('hwa',0.1+i*0.12,'<rect x="'+(x-15)+'" y="66" width="30" height="36" rx="8" fill="#E3EDFB" '+K(1.8,HC)+'/>'+hT(x,91,17,k*2,{c:'#2F63B5'}))+
+       hA('hwa',1.5+i*0.12,'<rect x="'+(x-15)+'" y="120" width="30" height="36" rx="8" fill="#FDE3DC" '+K(1.8,HC)+'/>'+hT(x,145,17,k*4,{c:'#C2412A'}));}).join('')+
+    hA('hwr',3,hT(200,186,18,'Every ×4 answer is a ×2 answer doubled!')),'the 2 and 4 tables'),
+   'Here are both tables for the quiz. Every ×4 answer is double the ×2 answer: 7 × 2 = 14, so 7 × 4 = <b>28</b>.'],
+  [hS(400,200,hA('hwa',0.1,hT(200,70,40,'4 × 7 = 7 × 4'))+hA('hwr',0.9,hT(200,130,26,'= 28',{c:'#7446AE'}))+hA('hwr',1.5,hT(200,175,19,'Turn the array around. Same dots!')),'order does not matter'),
+   '<b>Order does not matter.</b> 4 × 7 is the same as 7 × 4. If you know one, you know both!']
+ ]);},
+ "hw-x8":function(){return hPages("The 8 Times Table",[
+  [hS(400,210,hOcto(80,80,'#B796E8',0)+hOcto(200,80,'#F28B6B',0.7)+hOcto(320,80,'#6EB6F0',1.4)+hA('hwr',0.4,hT(80,180,26,'8'))+hA('hwr',1.1,hT(200,180,26,'16'))+hA('hwr',1.8,hT(320,180,26,'24')),'three octopuses'),
+   'An octopus has <b>8 arms</b>. 3 octopuses have 8 + 8 + 8 = 24 arms. That is <b>3 × 8 = 24</b>. In Greek: <i>η προπαίδεια του 8</i>, the 8 times table.'],
+  [hS(400,200,hCard(70,70,100,'3 × 2',null,0)+hArrow(126,70,150,0.6)+hCard(200,70,80,'6','#E3EDFB',0.9)+
+    hCard(70,150,100,'3 × 4',null,1.6)+hArrow(126,150,150,2.1)+hCard(200,150,80,'12','#FBEBCF',2.4)+
+    hArrow(246,110,272,2.9)+hCard(330,110,100,'3 × 8 = 24','#EDE3F8',3.2,20),'double three times'),
+   '<b>×8 is double, double, double.</b> 3 × 2 = 6. Double: 3 × 4 = 12. Double again: 3 × 8 = <b>24</b>.'],
+  [hS(400,210,[8,16,24,32,40,48,56,64,72,80].map(function(v,i){var x=40+(i%5)*80,y=i<5?60:140,s=String(v);
+     return hM(x,y)+hA('hwa',i*0.35,'<rect x="-34" y="-28" width="68" height="56" rx="14" fill="#fff" '+K(2.4,HC)+'/>'+'<text x="0" y="12" font-size="30" text-anchor="middle" font-weight="800" fill="'+HC+'">'+(s.length>1?s.slice(0,-1):'')+'<tspan fill="#E0452B">'+s.slice(-1)+'</tspan></text>')+'</g>';}).join(''),'the 8 times table'),
+   '<b>The secret pattern.</b> 8, 16, 24, 32, 40, 48, 56, 64, 72, 80. Look at the digits in the ones place (in red): <b>8, 6, 4, 2, 0</b>, then 8, 6, 4, 2, 0 again!'],
+  [hLine(0,40,[[0,8,'8'],[8,16,'16'],[16,24,'24'],[24,32,'32']],{step:8,start:0,alt:'jumps of 8 to 32'}),
+   '<i>Πόσες φορές;</i> means <b>How many times?</b> For ▢ × 8 = 32, jump by 8s until you land on 32. Count the jumps: <b>4</b>. So 4 × 8 = 32.'],
+  [hS(400,200,hA('hwa',0.1,hT(200,60,30,'0 × 6 = 0'))+hA('hwa',0.9,hT(200,115,30,'1 × 6 = 6'))+hA('hwa',1.7,hT(200,170,30,'10 × 6 = 60')),'three easy rules'),
+   '<b>Three easy rules</b> that work in every times table: zero groups is always <b>0</b>. One group is the number itself. Ten groups: put a <b>0</b> on the end, like 10 × 6 = 60.']
+ ]);},
+ "hw-split4":function(){return hPages("Split the 4",[
+  [hArr(7,4,{split:2,lab:'7 × 4',lab2:['7 × 2 = 14','7 × 2 = 14']}),
+   '<b>Big facts are made of small facts.</b> 4 is 2 + 2. So 7 × 4 splits into 7 × 2 and 7 × 2. Watch the dots move apart!'],
+  [hS(400,210,hA('hwr',0.2,hT(200,50,26,'7 × 4 = 7 × (2 + 2)'))+hA('hwr',1.2,hT(200,100,26,'= (7 × 2) + (7 × 2)'))+hA('hwr',2.2,hT(200,150,26,'= 14 + 14 = 28',{c:'#7446AE'}))+hA('hwa',3,hT(200,192,17,'Each line says the same thing in a new way.',{w:700})),'split with 2 + 2'),
+   'This is how your sheet writes it. Do each small fact, then add: 14 + 14 = <b>28</b>. Your teacher calls this the <b>distributive property</b>, in Greek <i>επιμεριστική ιδιότητα</i>. You can think of it as the splitting rule.'],
+  [hArr(3,5,{minus:1,lab:'3 × 5, cross out 1 column',lab2:['15 − 3 = 12']}),
+   '<b>4 is also 5 − 1.</b> Make 5 columns (3 × 5 = 15), then cross out 1 column (3 × 1 = 3). 15 − 3 = <b>12</b>. So 3 × 4 = 12.'],
+  [hS(400,210,hA('hwr',0.2,hT(200,50,26,'3 × 4 = 3 × (5 − 1)'))+hA('hwr',1.2,hT(200,100,26,'= (3 × 5) − (3 × 1)'))+hA('hwr',2.2,hT(200,150,26,'= 15 − 3 = 12',{c:'#7446AE'}))+hA('hwa',3,hT(200,192,17,'Fives are easy, so this is fast!',{w:700})),'split with 5 minus 1'),
+   'On the sheet: the first blank is the ×5 fact, the second is the ×1 fact, the last is the answer. <b>Minus</b>, because you took a column away.']
+ ]);},
+ "hw-split8":function(){return hPages("Split the 8",[
+  [hArr(4,8,{split:4,lab:'4 × 8',lab2:['4 × 4 = 16','4 × 4 = 16']}),
+   '<b>8 is 4 + 4.</b> So 4 × 8 splits into two 4 × 4 parts: 16 + 16 = <b>32</b>. If you know your 4s, you know your 8s!'],
+  [hS(400,210,hA('hwr',0.2,hT(200,50,26,'7 × 8 = 7 × (4 + 4)'))+hA('hwr',1.2,hT(200,100,26,'= (7 × 4) + (7 × 4)'))+hA('hwr',2.2,hT(200,150,26,'= 28 + 28 = 56',{c:'#7446AE'})),'split 8 into 4 and 4'),
+   'Your sheet writes it like this. 7 × 4 = 28, twice: 28 + 28 = <b>56</b>.'],
+  [hArr(3,10,{minus:2,lab:'3 × 10, cross out 2 columns',lab2:['30 − 6 = 24']}),
+   '<b>8 is also 10 − 2.</b> Tens are super easy: 3 × 10 = 30. Take away 3 × 2 = 6. 30 − 6 = <b>24</b>. So 3 × 8 = 24.'],
+  [hS(400,210,hA('hwr',0.2,hT(200,50,26,'8 × 8 = 8 × (10 − 2)'))+hA('hwr',1.2,hT(200,100,26,'= (8 × 10) − (8 × 2)'))+hA('hwr',2.2,hT(200,150,26,'= 80 − 16 = 64',{c:'#7446AE'}))+hA('hwa',3,hT(200,192,17,'Great for big ones like 8 × 8!',{w:700})),'split 8 into 10 minus 2'),
+   'For big ones the 10 − 2 trick is fast: 8 × 10 = 80, 8 × 2 = 16, and 80 − 16 = <b>64</b>. First box is the ×10 fact, second box is the ×2 fact.']
+ ]);},
+ "hw-apt":function(){return hPages("The Apartment Building",[
+  [hS(400,230,hBuilding(110,210,[[1],[0,3],[2]],0)+hA('hwa',0.8,'<rect x="225" y="40" width="150" height="56" rx="12" fill="#fff" '+K(3,HC)+'/>'+hT(300,80,36,'247'))+'<g transform="translate(205 120)">'+hA('hwr',1.4,'<g transform="scale(.62)">'+blocksSvg(2,4,7).replace(/^<svg[^>]*>|<\/svg>$/g,'')+'</g>')+'</g>'+hA('hwr',2.0,hT(300,196,17,'2 hundreds,')+hT(300,218,17,'4 tens, 7 ones')),'apartment 247'),
+   'Every apartment has a <b>3-digit number</b>. Apartment 247 has <b>2 hundreds, 4 tens and 7 ones</b>.'],
+  [hS(400,210,['Hundreds','Tens','Ones'].map(function(n,i){var x=80+i*120;return '<rect x="'+(x-52)+'" y="20" width="104" height="160" rx="14" fill="'+['#E3EDFB','#FBEBCF','#FDE3DC'][i]+'" '+K(2.4,HC)+'/>'+hT(x,48,18,n)+hA('hwdn',0.4+i*0.6,hT(x,120,64,[2,4,7][i]))+hA('hwr',2.2+i*0.3,hT(x,166,20,['200','40','7'][i],{c:'#7446AE'}));}).join(''),'place value chart'),
+   '<b>The place tells the value.</b> In 247, the 2 is worth 200, the 4 is worth 40, and the 7 is worth 7.'],
+  [hS(400,210,hT(200,40,20,'6 in the ones place, 3 in the hundreds place')+'<rect x="90" y="62" width="220" height="90" rx="16" fill="#fff" '+K(3,HC)+'/>'+hT(140,128,64,'3')+hT(260,128,64,'6')+
+    '<clipPath id="hwclip"><rect x="170" y="66" width="60" height="82"/></clipPath><g clip-path="url(#hwclip)"><g class="hwspin">'+[0,1,2,3,4,5,6,7,8,9,0].map(function(v,i){return hT(200,128+i*40,64,v,{c:'#7446AE'});}).join('')+'</g></g>'+
+    hA('hwr',1,hT(200,190,20,'306, 316, 326, 336 ... 396 all work!')),'many numbers fit'),
+   '<b>A number riddle.</b> 6 is in the ones place and 3 is in the hundreds place: 3 ▢ 6. The tens can be anything, so <b>many numbers work</b>: 306, 316, 326, all the way to 396.'],
+  [hS(400,230,hBuilding(138,210,null,0)+hT(10,92,15,'300s',{a:'start',c:'#C2412A'})+hT(10,136,15,'200s',{a:'start',c:'#C2412A'})+hT(10,180,15,'100s',{a:'start',c:'#C2412A'})+
+    hM(228,104)+hA('hwup',0.6,'<rect x="0" y="-26" width="30" height="34" rx="6" fill="#7446AE" '+K(2.4,HC)+'/>','--sy:44px')+'</g>'+
+    hA('hwr',0.4,hT(320,56,26,'247'))+hArrow(272,78,368,0.9,'#2F63B5')+hA('hwr',1.2,hT(320,112,20,'+10 = 257',{c:'#2F63B5'}))+hA('hwr',2.0,hT(320,160,20,'+100 = 347',{c:'#C2412A'}))+hA('hwr',2.6,hT(318,204,13,'Only one digit changes!',{w:700})),'ten more and a hundred more'),
+   '<b>10 more</b> changes the tens digit: 247 + 10 = 257. <b>100 more</b> changes the hundreds digit, like going up one floor: 247 + 100 = 347.'],
+  [hS(400,210,hT(85,120,54,'352')+hT(315,120,54,'298')+hM(200,104)+'<g class="hwchomp" style="--d:.6s"><path d="M-36 -40L36 0L-36 40" fill="#6FCB9C" '+K(3,HC)+'/><path d="M-26 -30l8 10 6-12 8 12 6-10 6 10" fill="#fff" '+K(1.6,HC)+'/><circle cx="-14" cy="-22" r="4" fill="'+HC+'"/></g></g>'+
+    hA('hwr',1.8,hT(200,190,22,'352 > 298')),'the alligator eats the bigger number'),
+   '<b>Compare with the alligator mouth.</b> It always opens toward the <b>bigger</b> number. 352 > 298 says <b>352 is greater than 298</b>, because 3 hundreds is more than 2 hundreds. <b>&lt;</b> means <b>is less than</b>. <b>=</b> means <b>is equal to</b>.'],
+  [hS(400,230,hCard(200,50,180,'364','#E3EDFB',0.2,34)+hCard(200,120,260,'300 + 60 + 4','#FBEBCF',1.0,28)+hCard(200,190,340,'three hundred sixty-four','#EDE3F8',1.8,22),'three ways to write a number'),
+   '<b>Three ways to write one number:</b> with digits (364), in expanded form (300 + 60 + 4), and in words (three hundred sixty-four).'],
+  [hLine(200,250,[[200,210,'+10'],[210,220,'+10'],[220,230,'+10'],[230,240,'+10']],{step:10,start:200,alt:'counting by tens'}),
+   '<b>Counting by tens:</b> 200, 210, 220, 230, 240. The tens digit goes up by one each time, and the ones digit stays the same.']
+ ]);},
+ "hw-zoo":function(){return hPages("At the Zoo",[
+  [hS(400,200,[0,1,2,3,4,5,6,7,8,9,10,11].map(function(i){var c=i<5?'#8A6A45':'#F4F1EA';return hBear(50+(i%6)*60,55+Math.floor(i/6)*60,c,i*0.12);}).join('')+hA('hwr',1.8,hT(200,188,22,'5 brown + 7 white = 12')),'twelve bears'),
+   '<b>Many ways to make 12.</b> Here 5 bears are brown and 7 are white: 5 + 7 = 12. It could also be 6 + 6, or 3 + 9, or 8 + 4. Lots of answers can be right!'],
+  [hArr(3,4,{lab:'3 rows, 4 cages in each row',lab2:['4 + 4 + 4 = 12'],c1:'#FFD84A'}),
+   '<b>An array</b> is rows and columns. 3 rows with 4 cages in each row: add one row at a time, 4 + 4 + 4 = <b>12</b> cages.'],
+  [hS(400,220,[0,1,2,3,4,5,6,7,8].map(function(i){return hMonkey(36+i*42,52,i*0.1);}).join('')+[0,1,2,3,4].map(function(i){return hMonkey(36+i*42,128,1+i*0.1);}).join('')+
+    hA('hwr',0.4,hT(14,24,16,'9 outside',{a:'start',c:'#3E9B6E'}))+hA('hwr',1.2,hT(14,102,16,'5 inside',{a:'start',c:'#2F63B5'}))+hA('hwr',1.8,hT(200,200,22,'14 − 9 = 5 inside')),'monkeys inside and outside'),
+   '<b>Part, part, whole.</b> 14 monkeys live here and 9 are outside. How many are inside? 14 − 9 = <b>5</b>. You can also think: 9 + ? = 14.'],
+  [hS(400,220,[0,1,2,3,4,5,6,7,8].map(function(i){return hMonkey(36+i*42,52,i*0.08,i>=5);}).join('')+[0,1,2,3,4].map(function(i){return hMonkey(36+i*42,128,0.8+i*0.08);}).join('')+
+    [0,1,2,3,4].map(function(i){return hA('hwf',1.4+i*0.15,'<path d="M'+(36+i*42)+' 70v40" stroke="#3E9B6E" stroke-width="3" stroke-dasharray="4 4"/>');}).join('')+hA('hwr',0.2,hT(14,24,16,'9 outside',{a:'start',c:'#3E9B6E'}))+hA('hwr',0.9,hT(14,102,16,'5 inside',{a:'start',c:'#2F63B5'}))+hA('hwr',2.4,hT(200,200,22,'4 more outside!',{c:'#C2412A'})),'matching to compare'),
+   '<b>How many more?</b> Match each monkey inside with one outside. The ones with no partner glow: <b>4 more</b> are outside. 9 − 5 = 4.'],
+  [hPairs(7,'monkey','7 is ODD: one is left over'),
+   '<b>Even or odd?</b> Put them in pairs. If one is <b>left over</b>, the number is <b>odd</b>. 7 makes 3 pairs and 1 left over, so 7 is odd.'],
+  [hPairs(6,'bear','6 is EVEN: everyone has a buddy'),
+   'If every one has a buddy, the number is <b>even</b>. 6 is even. Even numbers end in <b>0, 2, 4, 6 or 8</b>.']
+ ]);},
+ "hw-market":function(){return hPages("The Farmers' Market",[
+  [hLine(14,36,[[16,20,'4'],[20,30,'10'],[30,34,'4']],{start:16,alt:'hops from 16 to 34'}),
+   '<b>Subtract by hopping.</b> 34 − 16: start at 16 and hop up to 34. Hop 4 to 20, hop 10 to 30, hop 4 to 34. All the hops: 4 + 10 + 4 = <b>18</b>.'],
+  [hLine(14,36,[[34,24,'−10','#C2412A'],[24,18,'−6','#C2412A']],{start:34,alt:'hops back from 34'}),
+   'Or <b>hop back</b>. 34 − 16: take away the 10 first (34 − 10 = 24), then the 6 (24 − 6 = 18). Same answer: <b>18</b>.'],
+  [hS(400,220,hBasket(75,95,36,'#F2634B',0,true)+hBasket(200,95,25,'#6FCB9C',0.4)+hBasket(325,95,14,'#F2634B',0.8,true)+hA('hwr',1.6,hT(200,175,22,'6 + 4 = 10. Friends!',{c:'#C2412A'}))+hA('hwr',2.4,hT(200,205,20,'36 + 14 = 50, then 50 + 25 = 75')),'three baskets of apples'),
+   '<b>Adding 3 numbers?</b> Look for friends that make a ten. 36 and 14 end in 6 and 4, and 6 + 4 = 10! So 36 + 14 = 50, then 50 + 25 = <b>75</b>.'],
+  [hS(400,200,hA('hwr',0.2,hT(200,60,26,'36 + 25 + 14 = 75'))+hA('hwr',1,hT(200,110,26,'36 + 14 + 25 = 75'))+hA('hwa',1.8,hT(200,165,20,'Same numbers, any order, same total!',{c:'#7446AE'})),'any order'),
+   '<b>Why does it work?</b> You can add numbers in <b>any order</b> and the total stays the same. So pick the order that is easiest for you.'],
+  [hLine(24,38,[[27,30,'3'],[30,35,'5']],{start:27,alt:'from 27 up to 35'}),
+   '<b>A missing part.</b> A man has 12 cups and 15 cups. 12 + 15 = 27. He needs 35. Hop from 27 to 35: 3 + 5 = <b>8</b> more cups.'],
+  [hS(400,220,hJar(60,90,13,'#F7B955',0)+hJar(155,90,16,'#F2634B',0.3)+hJar(250,90,14,'#B796E8',0.6)+hJar(345,90,17,'#6EB6F0',0.9)+
+    hA('hwf',1.5,'<path d="M60 130q142 70 285 0" stroke="#3E9B6E" stroke-width="3" fill="none" stroke-dasharray="6 5"/><path d="M155 130q48 40 95 0" stroke="#C2412A" stroke-width="3" fill="none" stroke-dasharray="6 5"/>')+
+    hA('hwr',2.1,hT(92,182,18,'13 + 17 = 30',{c:'#3E9B6E'})+hT(308,182,18,'16 + 14 = 30',{c:'#C2412A'}))+hA('hwr',2.7,hT(200,210,22,'30 + 30 = 60 jars',{c:'#7446AE'})),'four jars'),
+   '<b>Adding 4 numbers?</b> Add two at a time. Find partners: 13 + 17 = 30 and 16 + 14 = 30. Then 30 + 30 = <b>60</b>.']
+ ]);},
+ "hw-subway":function(){return hPages("On the Subway",[
+  [hS(400,170,hM(0,0)+hA('hwin',0.1,hTrainCar(90,80,null,'#6EB6F0')+hTrainCar(210,80,null,'#6EB6F0')+hTrainCar(330,80,263,'#F7B955'))+'</g>'+hA('hwr',1.8,hT(200,150,20,'263 people on the train')),'a subway train'),
+   'Subway trains carry <b>hundreds</b> of people! Today we add and take away big 3-digit numbers, one place at a time.'],
+  [hColAnim(263,154,'+'),
+   '<b>Adding:</b> 263 + 154. Ones: 3 + 4 = 7. Tens: 6 + 5 = 11 tens, that is 1 hundred and 1 ten, so the 1 hundred goes up top. Hundreds: 2 + 1 + 1 = 4. Answer: <b>417</b>.'],
+  [hS(400,200,[0,1,2,3,4,5,6,7,8,9].map(function(i){return hA('hwdn',i*0.15,'<rect x="'+(40+i*16)+'" y="40" width="11" height="100" rx="3" fill="#F7B955" '+K(2,HC)+'/>');}).join('')+hArrow(220,90,262,1.8)+
+    hA('hwa',2.3,'<rect x="280" y="40" width="100" height="100" rx="5" fill="#8FB6F0" '+K(2.4,HC)+'/>')+hA('hwr',2.8,hT(200,180,20,'10 tens = 1 hundred')),'ten tens make a hundred'),
+   '<b>Regrouping is trading.</b> 10 ones make 1 ten. 10 tens make 1 hundred. When a column gets to 10 or more, you trade up.'],
+  [hColAnim(352,127,'−'),
+   '<b>Subtracting:</b> 352 − 127. Ones: 2 − 7? Not enough! Trade 1 ten for 10 ones: 12 − 7 = 5. Tens: now 4 − 2 = 2. Hundreds: 3 − 1 = 2. Answer: <b>225</b>.'],
+  [hColAnim(427,153,'−'),
+   '<b>Trading a hundred.</b> 427 − 153. Ones: 7 − 3 = 4, easy. Tens: 2 − 5? Not enough tens! Trade 1 hundred for 10 tens: 12 − 5 = 7. Hundreds: now 3 − 1 = 2. Answer: <b>274</b>.'],
+  [hS(400,200,hT(140,60,40,'241')+hT(140,110,40,'+ 356')+'<path d="M80 126H200" '+K(4,HC)+'/>'+
+    [['1 + 6 = 7',0.3],['4 + 5 = 9',1.0],['2 + 3 = 5',1.7]].map(function(p,i){return hA('hwr',p[1],hT(310,58+i*46,22,p[0]+'  ✓',{c:'#3E9B6E'}));}).join('')+hA('hwa',2.5,hT(140,170,40,'597',{c:'#7446AE'})),'no regrouping'),
+   '<b>No regrouping needed</b> when every column adds up to 9 or less. 241 + 356: the columns make 7, 9 and 5. Every column is 9 or less, so nothing is traded.'],
+  [hS(400,200,hM(0,0)+hA('hwin',0.1,hTrainCar(110,70,260,'#F7B955'))+'</g>'+hA('hwr',1.4,hT(270,50,22,'− 130 get off',{c:'#C2412A'}))+hA('hwr',2.2,hT(270,90,22,'+ 85 get on',{c:'#3E9B6E'}))+
+    hA('hwa',3,hT(200,160,22,'260 − 130 = 130, then 130 + 85 = 215')),'two steps'),
+   '<b>Two steps.</b> 260 people. 130 get off: 260 − 130 = 130. Then 85 get on: 130 + 85 = <b>215</b>. Do one step at a time.']
+ ]);}
+};
+
+/* ---------- the practice rounds ---------- */
+defMod({id:"hw-quiz24",station:"nums",hw:1,t:"Quiz Warm-up: ×2 and ×4",d:"Doubles and double-doubles for Tuesday's quiz",ico:"nums",n:8,onRoundEnd:hwMark,gen:function(lvl,n){
+  return hwLesson("hw-quiz24").concat(makeN(HWL?4:n,function(i){
+    var f=i%2?4:2,a=ri(lvl<=2?1:0,10),kind='prod';
+    if(lvl<=1&&f===4)a=ri(1,5);
+    if(lvl>=2&&i%3===2)kind='miss';
+    if(lvl>=2&&i%4===3)kind='dd';
+    if(kind==='miss'){if(!a)a=ri(1,10);return numQ('<span class="blank">▢</span> × '+f+' = '+(a*f),a,{title:'Πόσες φορές; How many times?',why:a+' × '+f+' = '+(a*f)+'.',hint:'Count by '+f+'s until you reach '+(a*f)+'. How many jumps?',key:'m'+f+'_'+a});}
+    if(kind==='dd'){if(!a)a=ri(2,10);return numQ(a+' × 2 = '+(a*2)+'.<br>So '+a+' × 4 = ?',a*4,{why:'Double '+(a*2)+' is '+(a*4)+'. ×4 is double the ×2 answer.',hint:'×4 is double the ×2 answer: '+(a*2)+' + '+(a*2)+'.',key:'d'+a});}
+    return numQ(a+' × '+f+' = ?',a*f,{fig:factFig(a,f,lvl),why:f===2?'Double '+a+' is '+(a*2)+'.':'Double '+a+' is '+(a*2)+', and double again is '+(a*4)+'.',hint:f===2?'×2 means double: '+a+' + '+a+'.':'Double '+a+', then double again.',key:'p'+f+'_'+a});
+  }));
+}});
+defMod({id:"hw-x8",station:"nums",hw:1,t:"The 8 Times Table",d:"Η προπαίδεια του 8: products and missing numbers",ico:"nums",n:8,onRoundEnd:hwMark,gen:function(lvl,n){
+  return hwLesson("hw-x8").concat(makeN(HWL?4:n,function(i){
+    var easyA=[1,2,5,10,3,4],a=lvl<=1?pick1(easyA):ri(0,10),kind=(lvl>=3&&i%2)||(lvl===2&&i%3===2)?'miss':'prod';
+    if(lvl>=4&&i%4===0)kind='story';
+    if(kind==='story'){a=ri(3,9);var th=pick1([['spiders','legs'],['octopuses','arms']]);
+      return numQ('There are <b>'+a+'</b> '+th[0]+'. Each one has 8 '+th[1]+'. How many '+th[1]+' in all?',a*8,{why:a+' × 8 = '+(a*8)+'.',hint:'Double '+a+' three times: '+(a*2)+', '+(a*4)+', '+(a*8)+'.',key:'s'+a+th[0]});}
+    if(kind==='miss'){return numQ('<span class="blank">▢</span> × 8 = '+(a*8),a,{title:'Πόσες φορές; How many times?',why:a+' × 8 = '+(a*8)+'.',hint:a===0?'What times 8 gives nothing at all?':'Count by 8s: 8, 16, 24, 32, 40... How many jumps to '+(a*8)+'?',key:'m'+a});}
+    return numQ(a+' × 8 = ?',a*8,{title:'Βρίσκω το γινόμενο: find the answer',fig:lvl<=2?factFig(a,8,lvl):'',why:a+' × 8 = '+(a*8)+'.'+(a>0&&a<10?' Double, double, double: '+(a*2)+', '+(a*4)+', '+(a*8)+'.':''),hint:a===0?'Zero groups of 8 is...?':'Double '+a+' three times.',key:'p'+a});
+  }));
+}});
+function splitQ(nn,base,minus,lvl){
+  var A=base===4?(minus?[5,1]:[2,2]):(minus?[10,2]:[4,4]),sym=minus?'−':'+',p1=nn*A[0],p2=nn*A[1],ans=nn*base;
+  var l1=lvl>=5?[nn+' × '+base+' = '+nn+' × (',{a:A[0]},' '+sym+' ',{a:A[1]},')']:[nn+' × '+base+' = '+nn+' × ('+A[0]+' '+sym+' '+A[1]+')'];
+  var lines=[l1,['= ('+nn+' × '+A[0]+') '+sym+' ('+nn+' × '+A[1]+')'],['= ',{a:p1},' '+sym+' ',{a:p2},' = ',{a:ans}]];
+  var fig=lvl>=4?'':(minus?hArr(nn,A[0],{minus:A[1],alt:nn+' rows of '+A[0]+' with '+A[1]+' crossed out'}):hArr(nn,base,{split:A[0],alt:nn+' rows of '+base+' split in two'}));
+  return blanksQ('Fill in the boxes.',lines,{title:base===4?(minus?'Το 4 ως 5 − 1: the 4 as 5 − 1':'Το 4 ως 2 + 2: the 4 as 2 + 2'):(minus?'Το 8 ως 10 − 2: the 8 as 10 − 2':'Το 8 ως 4 + 4: the 8 as 4 + 4'),fig:fig,key:'sp'+base+(minus?'m':'p')+nn,
+    hint:'First box: '+nn+' × '+A[0]+'. Second box: '+nn+' × '+A[1]+'. Then '+(minus?'take away':'add')+'.',
+    why:nn+' × '+A[0]+' = '+p1+' and '+nn+' × '+A[1]+' = '+p2+'. '+p1+' '+sym+' '+p2+' = '+ans+', so '+nn+' × '+base+' = '+ans+'.'});
+}
+function splitPickQ(base){
+  var nn=ri(3,9),good=base===4?'('+nn+' × 2) + ('+nn+' × 2)':'('+nn+' × 4) + ('+nn+' × 4)',
+      w=base===4?['('+nn+' × 2) + ('+nn+' × 1)','('+nn+' × 5) + ('+nn+' × 1)','('+nn+' × 4) + ('+nn+' × 4)']:['('+nn+' × 4) + ('+nn+' × 2)','('+nn+' × 10) + ('+nn+' × 2)','('+nn+' × 2) + ('+nn+' × 2)'];
+  return mcQ('Which is the same as <b>'+nn+' × '+base+'</b>?',good,w,{key:'pk'+base+nn,why:base+' = '+(base/2)+' + '+(base/2)+', so '+nn+' × '+base+' = '+good+' = '+(nn*base)+'.',hint:'Which one still makes '+base+' in each row? Picture the dots.'});
+}
+var SHEET_AVOID={"4p":[8,3,10,6,2],"4m":[7,2,9,4,6],"8p":[8,3,10,6,2],"8m":[7,2,9,4,6]};
+function splitN(base,minus,lvl){var av=SHEET_AVOID[base+(minus?'m':'p')],pool=[1,2,3,4,5,6,7,8,9,10].filter(function(x){return av.indexOf(x)<0&&(lvl>=4||x<=9)&&(lvl<=1||x>1);});return pick1(pool);}
+defMod({id:"hw-split4",station:"nums",hw:1,t:"Split the 4",d:"4 = 2 + 2 and 4 = 5 − 1",ico:"nums",n:5,onRoundEnd:hwMark,gen:function(lvl,n){
+  return hwLesson("hw-split4").concat(makeN(HWL?3:n,function(i){
+    if(lvl>=3&&i===n-1)return splitPickQ(4);
+    var minus=lvl<=1?false:i%2===1;return splitQ(splitN(4,minus,lvl),4,minus,lvl);}));
+}});
+defMod({id:"hw-split8",station:"nums",hw:1,t:"Split the 8",d:"8 = 4 + 4 and 8 = 10 − 2",ico:"nums",n:5,onRoundEnd:hwMark,gen:function(lvl,n){
+  return hwLesson("hw-split8").concat(makeN(HWL?3:n,function(i){
+    if(lvl>=3&&i===n-1)return splitPickQ(8);
+    var minus=lvl<=1?false:i%2===1;return splitQ(splitN(8,minus,lvl),8,minus,lvl);}));
+}});
+
+defMod({id:"hw-apt",station:"nums",hw:1,t:"The Apartment Building",d:"3-digit numbers, 10 more, 100 more, compare",ico:"nums",n:6,onRoundEnd:hwMark,gen:function(lvl,n){
+  var kinds=lvl<=1?['place','more','cmp','build','tens','more']:lvl===2?['riddle','write','more','cmp','expandFill','tens','build','word']:['riddle','write','more','cmp','word','tens','value','expandFill','expand','build'];
+  var ks=shuf(kinds).slice(0,HWL?4:n);
+  return hwLesson("hw-apt").concat(makeN(ks.length,function(i){
+    var k=ks[i%ks.length],h=ri(1,9),t=ri(0,9),u=ri(0,9);while(t===h||u===h||u===t){t=ri(0,9);u=ri(0,9);}var num=h*100+t*10+u,nm=pick1(NAMES),nm2=pick1(NAMES.filter(function(x){return x!==nm;}));
+    if(k==='riddle'){var o=ri(1,9),hh=ri(1,8);while(hh===o)hh=ri(1,8);var tt=ri(0,9);while(tt===o||tt===hh)tt=ri(0,9);var good=''+hh+tt+o,ds=[],c=[''+o+tt+hh,''+tt+hh+o,''+hh+o+tt,''+o+hh+tt,''+(hh+1)+tt+o,''+hh+tt+((o+1)%10)];
+      if(o===9&&hh===1)return null;
+      c.forEach(function(x){if(x!==good&&x[0]!=='0'&&!(x[2]===String(o)&&x[0]===String(hh))&&ds.indexOf(x)<0)ds.push(x);});
+      return mcQ(nm+'\'s apartment number has <b>'+o+'</b> in the ones place and <b>'+hh+'</b> in the hundreds place. Which could it be?',good,ds.slice(0,3),{cols:2,key:'rd'+o+hh,why:good+' has '+hh+' hundreds and '+o+' ones. Any tens digit works.',hint:'The ones place is on the right. The hundreds place is on the left.'});}
+    if(k==='more'){var s=pick1(lvl<=1?[10,100]:[10,100,-10,-100]),N=lvl>=4?pick1([ri(191,199),ri(290,299),ri(110,890)]):ri(110,880);if(s<0&&N<200)N+=200;
+      var ans=N+s;if(ans>999){N-=200;ans=N+s;}if(N===513||N===519||N===119)return null;
+      var cross=Math.floor(N/100)!==Math.floor(ans/100)&&Math.abs(s)===10;
+      return numQ(nm+' lives in apartment <b>'+N+'</b>. '+nm2+'\'s number is <b>'+Math.abs(s)+' '+(s>0?'more':'less')+'</b>. What is '+nm2+'\'s apartment number?',ans,{key:'mo'+N+s,why:N+(s>0?' + ':' − ')+Math.abs(s)+' = '+ans+'. '+(cross?'The tens went past 9, so the hundreds changed too!':Math.abs(s)===10?'The tens digit changes.':'The hundreds digit changes.'),hint:Math.abs(s)===10?'Change the tens digit by one. Watch out if the tens digit is 9!':'Change the hundreds digit by one.'});}
+    if(k==='write'){var o2=ri(1,9),h2=ri(1,8);while(h2===o2||(o2===9&&h2===1))h2=ri(1,8);
+      return {kind:'custom',prompt:nm+'\'s apartment number has <b>'+o2+'</b> in the ones place and <b>'+h2+'</b> in the hundreds place. Type a number that <b>could</b> be '+nm+'\'s.',key:'wr'+o2+h2,
+        hint:'Put '+h2+' first, then any digit for the tens, then '+o2+' last.',why:'Any number like '+h2+'▢'+o2+' works, for example '+h2+'0'+o2+', '+h2+'5'+o2+' or '+h2+'9'+o2+'.',answerText:h2+'▢'+o2+' (like '+h2+'4'+o2+')',
+        example:h2*100+R(10)*10+o2,build:anyNumWidget(function(v){return v.length===3&&v[0]===String(h2)&&v[2]===String(o2);},h2*100+40+o2)};}
+    if(k==='expandFill'){var eh=ri(1,9),et=ri(1,9),eu=ri(1,9),en=eh*100+et*10+eu;if(en===523||eh===et||et===eu||eh===eu)return null;
+      return blanksQ('Write <b>'+en+'</b> two other ways.',[[en+' = ',{a:eh*100},' + ',{a:et*10},' + ',{a:eu}],[en+' = ',{a:eh},' hundreds ',{a:et},' tens ',{a:eu},' ones']],{key:'ef'+en,why:en+' = '+(eh*100)+' + '+(et*10)+' + '+eu+' = '+eh+' hundreds '+et+' tens '+eu+' ones.',hint:'The first box is worth hundreds, so it ends in two zeros.'});}
+    if(k==='cmp'){var a=num,b;if(lvl<=2)b=ri(1,9)*100+ri(0,99);else{b=pick1([h*100+u*10+t,h*100+ri(0,99),a]);if(R(5)===0)b=a;}
+      if(b<100)b+=100;return cmpQ(a,b);}
+    if(k==='place'){var pl=pick1([['ones',u],['tens',t],['hundreds',h]]);return numQ('Look at <b>'+num+'</b>. Which digit is in the <b>'+pl[0]+'</b> place?',pl[1],{fig:blocksSvg(h,t,u),key:'pl'+num+pl[0],why:num+' is '+h+' hundreds, '+t+' tens and '+u+' ones.',hint:'Hundreds on the left, then tens, then ones on the right.'});}
+    if(k==='value'){if(!t)return null;var pv=pick1([[h,h*100,'hundreds'],[t,t*10,'tens']]);var nn2=num;
+      return numQ('In <b>'+nn2+'</b>, how much is the digit <b>'+pv[0]+'</b> worth?',pv[1],{key:'v'+nn2+pv[0],why:'It is in the '+pv[2]+' place, so it is worth '+pv[1]+'.',hint:'Which place is it in? Hundreds, tens or ones?'});}
+    if(k==='expand'){if(!t||!u)return null;var gd=h*100+' + '+t*10+' + '+u,w=[h+' + '+t+' + '+u,h*100+' + '+u*10+' + '+t,h*10+' + '+t*10+' + '+u];if(t===u)w[1]=(h+1)*100+' + '+t*10+' + '+u;
+      return mcQ('Which is <b>'+num+'</b> in expanded form?',gd,w,{key:'ex'+num,why:num+' = '+gd+'.',hint:'The first digit is worth hundreds, so write it with two zeros.'});}
+    if(k==='word'){if(t<2)t=ri(2,9);num=h*100+t*10+u;var gw=nWords(num),ww=[nWords(h*100+u*10+t),nWords(t*100+h*10+u),nWords(h*100+((t+1)%10||2)*10+u)].filter(function(x){return x!==gw;});
+      return mcQ('Which is <b>'+num+'</b> in words?',gw,ww.slice(0,3),{key:'w'+num,why:num+' = '+gw+'.',hint:'Read it in parts: '+h+' hundreds, then '+t*10+', then '+u+'.'});}
+    if(k==='tens'){var st=lvl>=4?pick1([ri(1,8)*100+70,ri(1,8)*100+80]):ri(1,8)*100+ri(0,5)*10;if(st===100)return null;
+      return blanksQ('The apartment numbers go up by tens. What are the next 3 numbers?',[[st+', ',{a:st+10},', ',{a:st+20},', ',{a:st+30}]],{key:'t'+st,why:st+', '+(st+10)+', '+(st+20)+', '+(st+30)+'. The tens digit goes up by one each time.',hint:'Add 10 each time. Only the tens digit changes'+(lvl>=4?' until you reach the next hundred.':'.')});}
+    var bh=ri(1,lvl<=1?3:9),bt=ri(0,lvl<=1?4:9),bu=ri(0,lvl<=1?5:9),bn=bh*100+bt*10+bu;
+    return {kind:'custom',prompt:'Apartment <b>'+bn+'</b>. Build it with blocks, using the + and − buttons.',key:'bb'+bn,hint:'Say it in parts: '+bh+' hundreds, '+bt+' tens, '+bu+' ones.',why:bh+' hundreds, '+bt+' tens and '+bu+' ones make '+bn+'.',answerText:String(bn),build:blockWidget(bn)};
+  }));
+}});
+
+defMod({id:"hw-zoo",station:"nums",hw:1,t:"At the Zoo",d:"Make a number, arrays, how many more, even and odd",ico:"nums",n:6,onRoundEnd:hwMark,gen:function(lvl,n){
+  var kinds=lvl<=1?['make','array','inside','evenodd','more','howknow']:['make','pair','array','inside','more','evenodd','howknow'];
+  var ks=shuf(kinds).slice(0,HWL?4:n),big=lvl>=4;
+  return hwLesson("hw-zoo").concat(makeN(ks.length,function(i){
+    var k=ks[i%ks.length];
+    if(k==='make'){var T=big?ri(14,20):ri(9,15),p=ri(2,T-2);var an=pick1([['bears','brown','white'],['birds','red','blue'],['turtles','big','small']]);
+      return numQ('There are <b>'+T+'</b> '+an[0]+' in all. <b>'+p+'</b> are '+an[1]+'. The rest are '+an[2]+'. How many are '+an[2]+'?',T-p,{key:'mk'+T+p+an[0],why:p+' + '+(T-p)+' = '+T+'.',hint:'Think: '+p+' + ? = '+T+'. Count up from '+p+'.'});}
+    if(k==='pair'){var T2=big?ri(13,19):ri(10,14),a=ri(2,T2-2),good=a+' + '+(T2-a),ws=[],c;
+      [[a,T2-a+1],[a+1,T2-a+1],[a,T2-a-2],[a+2,T2-a+1]].forEach(function(x){var s=x[0]+' + '+x[1];if(x[0]+x[1]!==T2&&ws.indexOf(s)<0)ws.push(s);});
+      return mcQ('There are <b>'+T2+'</b> bears. Which could be the brown bears + white bears?',good,ws.slice(0,3),{cols:2,key:'pr'+T2+a,why:good+' = '+T2+'. Other pairs that make '+T2+' would also be right.',hint:'Add each pair. Which one makes exactly '+T2+'?'});}
+    if(k==='array'){var r=ri(2,big?5:4),c2=ri(2,big?5:4);while(r===3&&c2===3)c2=ri(2,5);var toks=[],j;for(j=0;j<r;j++){toks.push({a:c2});toks.push(j<r-1?' + ':' = ');}toks.push({a:r*c2});
+      return blanksQ('The bird house has <b>'+r+' rows</b> of cages with <b>'+c2+' cages</b> in each row. Fill in the number sentence.',[toks],{fig:arraySvg(r,c2,'#FFD84A'),key:'ar'+r+c2,why:r+' rows of '+c2+': '+Array(r).fill(c2).join(' + ')+' = '+(r*c2)+' cages.',hint:'Each box is one row. How many cages in one row?'});}
+    if(k==='inside'){var W=big?ri(14,19):ri(11,16),o=ri(W-9,9);if(o<=W/2)o=Math.ceil(W/2)+1;if(W===13&&o===8)return null;
+      return numQ('There are <b>'+W+'</b> monkeys. <b>'+o+'</b> are outside. The rest are inside. How many monkeys are inside?',W-o,{key:'in'+W+o,why:W+' − '+o+' = '+(W-o)+'. Check: '+o+' + '+(W-o)+' = '+W+'.',hint:'Think: '+o+' + ? = '+W+'. Make a 10 first: '+o+' + '+(10-o)+' = 10.'});}
+    if(k==='more'){var o2=ri(6,big?15:10),i2=ri(2,o2-1);if(o2===8&&i2===5)return null;
+      return numQ('<b>'+o2+'</b> monkeys are outside and <b>'+i2+'</b> are inside. How many <b>more</b> monkeys are outside than inside?',o2-i2,{key:'mr'+o2+i2,why:o2+' − '+i2+' = '+(o2-i2)+' more.',hint:'Match them up in pairs. How many outside have no partner?'});}
+    if(k==='evenodd'){var v=lvl<=2?ri(2,12):big?ri(13,99):ri(2,20),ev=v%2===0;
+      return {kind:'mc',prompt:'Is <b>'+v+'</b> even or odd?',fig:lvl<=2?hPairs(v,v%3?'monkey':'bear'):'',opts:[{t:'Even',ok:ev},{t:'Odd',ok:!ev}],cols:2,fixed:true,key:'eo'+v,answerText:ev?'Even':'Odd',
+        why:ev?v+' makes pairs with none left over, so it is even.':v+' makes pairs with 1 left over, so it is odd.',hint:'Make pairs. Is one left over? Or look at the ones digit: 0, 2, 4, 6, 8 is even.'};}
+    var v2=ri(3,19),ev2=v2%2===0,goodR=ev2?'Pairs with none left over.':'Pairs with 1 left over.',
+        wr=[ev2?'Pairs with 1 left over.':'Pairs with none left over.','It is a big number.','It looks '+(ev2?'even':'odd')+' to me.'];
+    return mcQ('<b>'+v2+'</b> is '+(ev2?'even':'odd')+'. Which is the best way to explain how you know?',goodR,wr,{key:'hk'+v2,why:goodR+' That is what even and odd mean.',hint:'Even and odd are all about making pairs.'});
+  }));
+}});
+
+defMod({id:"hw-market",station:"nums",hw:1,t:"The Farmers' Market",d:"Number line, 3 and 4 numbers, missing parts",ico:"nums",n:6,onRoundEnd:hwMark,gen:function(lvl,n){
+  var kinds=lvl<=1?['sub','add3','missing','diff','sub','why']:['sub','add3','missing','add4','diff','why','sub2'];
+  var ks=shuf(kinds).slice(0,HWL?4:n);
+  return hwLesson("hw-market").concat(makeN(ks.length,function(i){
+    var k=ks[i%ks.length];
+    if(k==='sub'||k==='sub2'){var tot=lvl<=1?ri(25,39):ri(31,49),part=lvl<=1?ri(11,tot%10?10+tot%10:14):ri(11,19);if(lvl<=1&&part%10>tot%10)part=10+tot%10;if(part>=tot)part=tot-5;
+      if(tot===32&&(part===13||part===15))return null;
+      var what=k==='sub'?['farmers','sell fruit','do not sell fruit']:['farmers','do not sell bread','sell bread'];
+      var lo=Math.max(0,part-2),hi=tot+2;
+      return numQ('There are <b>'+tot+'</b> farmers at the market. <b>'+part+'</b> '+what[1]+'. How many '+what[2]+'?',tot-part,{fig:lvl<=3&&hi-lo<=26?hLine(lo,hi,[],{alt:'a number line from '+lo+' to '+hi}):'',key:'sb'+tot+part+k,
+        why:tot+' − '+part+' = '+(tot-part)+'.',hint:'Start at '+part+' on the number line and hop up to '+tot+'. Add up your hops.'});}
+    if(k==='add3'){var t1=ri(2,4),o1=ri(1,9),x=t1*10+o1,y=ri(1,3)*10+(10-o1)%10,z=ri(11,29);if(y<10)y+=10;if(lvl<=1){x=ri(11,25);y=ri(10,20);z=ri(10,15);}
+      var arr=shuf([x,y,z]),s=x+y+z;if(s===84)return null;
+      return numQ('Apples: <b>'+arr[0]+'</b> in a big basket, <b>'+arr[1]+'</b> in a small basket and <b>'+arr[2]+'</b> in a bucket. How many apples in all?',s,{key:'a3'+arr.join('_'),why:lvl<=1?arr.join(' + ')+' = '+s+'.':x+' + '+y+' = '+(x+y)+' (friends make a ten!), then '+(x+y)+' + '+z+' = '+s+'.',hint:'Look for two numbers whose ones digits make 10. Add those first.'});}
+    if(k==='missing'){var a=ri(8,16),b=ri(9,18),need=a+b+ri(2,9);if(a+b===29&&need===33)return null;
+      return numQ('A farmer has a stack of <b>'+a+'</b> cups and a stack of <b>'+b+'</b> cups. He needs <b>'+need+'</b> cups in all. How many more cups does he need?',need-a-b,{key:'ms'+a+b+need,why:a+' + '+b+' = '+(a+b)+'. Then '+(a+b)+' + '+(need-a-b)+' = '+need+'.',hint:'Two steps. First add the two stacks. Then count up to '+need+'.'});}
+    if(k==='add4'){var friendly=R(2)===0,p1=ri(11,18),q1=ri(11,18),p2,q2;
+      if(friendly){p2=pick1([20,30])-p1;q2=pick1([20,30,40])-q1;if(p2<10)p2+=10;if(q2<10)q2+=10;}else{p2=ri(10,19);q2=ri(10,19);}
+      var four=shuf([p1,p2,q1,q2]),s4=p1+p2+q1+q2;if(s4===58&&!friendly)return null;
+      return numQ('A farmer sells <b>'+four.join('</b>, <b>')+'</b> jars of jam. How many jars in total?',s4,{key:'a4'+four.join('_'),why:p1+' + '+p2+' = '+(p1+p2)+' and '+q1+' + '+q2+' = '+(q1+q2)+'. Then '+(p1+p2)+' + '+(q1+q2)+' = '+s4+'.',hint:friendly?'Find two partners that make a ten, like '+p1+' and '+p2+'.':'Add two at a time: '+p1+' + '+p2+', then '+q1+' + '+q2+'. Then add those two answers.'});}
+    if(k==='diff'){var c1=ri(12,25),c2=ri(8,c1-2);
+      return numQ('She sells <b>'+c1+'</b> jars of cherry jam and <b>'+c2+'</b> jars of peach jam. How many <b>more</b> jars of cherry jam than peach jam?',c1-c2,{key:'df'+c1+c2,why:c1+' − '+c2+' = '+(c1-c2)+'.',hint:'"How many more" means find the difference: count up from '+c2+' to '+c1+'.'});}
+    var W=pick1([
+      ['Why can you add 36 + 14 first, and then add 25?','Any order gives the same total.',['You must add the first two numbers first.','A new order makes the total bigger.','Because 25 is the smallest number.']],
+      ['To find 34 − 16, Mia hops from 16 up to 34. Why does that work?','The hops measure the gap between them.',['Hopping up adds both numbers together.','Because 16 is an even number.','You can only subtract by hopping back.']],
+      ['Why is 28 + 12 easy to add?','8 and 2 make a ten, so it is 40.',['Both numbers are even numbers.','28 comes after 12 when you count.','You can add the tens and skip the ones.']],
+      ['Tom says 25 + 18 + 15 is the same as 25 + 15 + 18. Is he right?','Yes, the order does not change the total.',['No, the total changes when you move numbers.','Yes, but only because 25 comes first.','No, you have to add from left to right.']],
+      ['To find 40 − 23, why might you count up from 23?','Counting up finds how far apart they are.',['Counting up always gives the bigger answer.','Because 23 is close to 20.','You cannot take away from a number like 40.']],
+      ['How can you check that 52 − 17 = 35?','Add back: 35 + 17 should make 52.',['Take away 17 again from 35.','See if 35 looks right.','Add 52 and 17 together.']],
+      ['Lily adds 19 + 6 by thinking 20 + 5. Why does that work?','She moved 1 from the 6 over to the 19.',['20 + 5 is always the same as anything.','Because 19 is nearly the same as 6.','She made both numbers bigger.']]]);
+    return mcQ(W[0],W[1],W[2],{key:'wy'+W[0],why:W[1],hint:'Which answer explains the math, not just what the numbers look like?'});
+  }));
+}});
+
+defMod({id:"hw-subway",station:"nums",hw:1,t:"On the Subway",d:"Add and subtract 3-digit numbers, regrouping",ico:"nums",n:5,onRoundEnd:hwMark,gen:function(lvl,n){
+  var kinds=lvl<=1?['add','sub','add','noreg','two']:['add','sub','noreg','two','who','least','sub'];
+  var ks=shuf(kinds).slice(0,HWL?4:n);
+  return hwLesson("hw-subway").concat(makeN(ks.length,function(i){
+    var k=ks[i%ks.length],nm=pick1(NAMES),nm2=pick1(NAMES.filter(function(x){return x!==nm;}));
+    function mk(reg){/* two 3-digit numbers; reg: 0 none, 1 ones only, 2 ones and tens */
+      var a=[ri(1,5),ri(0,9),ri(0,9)],b=[ri(1,3),0,0],c;
+      if(reg===0){b[2]=ri(0,9-a[2]);b[1]=ri(0,9-a[1]);}
+      else if(reg===1){if(a[2]<2)a[2]=ri(2,9);b[2]=ri(10-a[2],9);if(a[1]>7)a[1]=ri(0,7);b[1]=ri(0,8-a[1]);}
+      else if(reg===3){b[2]=ri(0,9-a[2]);if(a[1]<1)a[1]=ri(1,9);b[1]=ri(10-a[1],9);}
+      else{if(a[2]<2)a[2]=ri(2,9);if(a[1]<1)a[1]=ri(1,9);b[2]=ri(10-a[2],9);b[1]=ri(Math.max(0,9-a[1]),9);}
+      b[0]=Math.min(b[0],8-a[0]);if(b[0]<1){a[0]=ri(1,4);b[0]=ri(1,8-a[0]);}
+      return [a[0]*100+a[1]*10+a[2],b[0]*100+b[1]*10+b[2]];}
+    if(k==='add'){var reg=lvl<=1?0:lvl===2?1:lvl>=4?2:R(2)+1,p=mk(reg);if(p[0]+p[1]===526)return null;
+      return numQ('<b>'+p[0]+'</b> people are on one train and <b>'+p[1]+'</b> on another. How many people in all?',p[0]+p[1],{fig:hColumn(p[0],p[1],'+',false),key:'ad'+p.join('_'),why:p[0]+' + '+p[1]+' = '+(p[0]+p[1])+'.',hint:'Add the ones first, then the tens, then the hundreds. 10 or more in a column? Trade it up.'});}
+    if(k==='sub'){var reg2=lvl<=1?0:lvl===2?pick1([1,3]):lvl>=4?pick1([2,3]):pick1([1,2,3]),q=mk(reg2),big=q[0]+q[1],sm=q[1];if(big===358&&sm===163)return null;
+      if(big===382&&sm===144)return null;
+      return numQ('<b>'+big+'</b> people are on '+nm+'\'s train and <b>'+sm+'</b> on '+nm2+'\'s. How many <b>more</b> people are on '+nm+'\'s train?',big-sm,{fig:hColumn(big,sm,'−',false),key:'sb'+big+'_'+sm,why:big+' − '+sm+' = '+(big-sm)+'.',hint:'Start with the ones. Not enough ones? Trade 1 ten for 10 ones.'});}
+    if(k==='noreg'){var good=mk(0),A=good[0],B=good[1];if(A%10===0||B%10===0||A===B)return null;if((A===135&&B===163)||(A===163&&B===135))return null;
+      var C=ri(1,2)*100+ri(0,9)*10+9;
+      function rg(x,y){return x%10+y%10>9||Math.floor(x/10)%10+Math.floor(y/10)%10>9;}
+      if(A+C>999||B+C>999||!rg(A,C)||!rg(B,C)||C===A||C===B)return null;
+      var st3=shuf([A,B,C]);
+      return mcQ('People waiting at three stations: <b>'+st3.join('</b>, <b>')+'</b>. Ella adds two of these numbers and does <b>not</b> need to regroup. Which two does she add?',A+' and '+B,[A+' and '+C,B+' and '+C],{key:'nr'+A+B+C,why:A+' + '+B+': every column is 9 or less, so nothing is traded. Answer: '+(A+B)+'.',hint:'Add the ones of each pair. Then the tens. Does any column reach 10?'});}
+    if(k==='least'){var P3=ri(3,4)*100+ri(1,9)*10,off3=ri(1,2)*100+ri(0,4)*10,mn=ri(9,12)*10+ri(0,9),J3=P3-off3+mn-ri(20,90),aft=P3-off3+mn;if(J3<100)return null;
+      return mcQ(nm+'\'s train has <b>'+P3+'</b> people. <b>'+off3+'</b> get off. Then <b>at least '+mn+'</b> people get on. '+nm2+'\'s train has <b>'+J3+'</b> people. Whose train has more people now?',nm+'\'s train',[nm2+'\'s train','You cannot tell'],{key:'lt'+P3+off3+mn+J3,
+        why:'Even with only '+mn+' getting on: '+P3+' − '+off3+' = '+(P3-off3)+', + '+mn+' = '+aft+', and '+aft+' > '+J3+'. More people getting on only makes it bigger.',hint:'"At least" means that many or more. Try the smallest number first.'});}
+    if(k==='two'){var P=ri(2,6)*100+ri(1,9)*10,off=ri(1,Math.floor(P/100)-1)*100+ri(0,4)*10,on=ri(20,95);
+      return numQ('A train has <b>'+P+'</b> people. At a big station <b>'+off+'</b> get off. Then <b>'+on+'</b> get on. How many people are on the train now?',P-off+on,{key:'tw'+P+off+on,why:P+' − '+off+' = '+(P-off)+', then '+(P-off)+' + '+on+' = '+(P-off+on)+'.',hint:'Two steps. First take away the people who got off. Then add the people who got on.'});}
+    var t2=ri(3,9),P2=ri(3,4)*100+t2*10,ot=lvl<=2?ri(0,t2):ri(0,9),off2=ri(1,2)*100+ot*10,after0=P2-off2,on2=lvl<=2?ri(1,9-(Math.floor(after0/10)%10))*10:ri(80,130),after=after0+on2,J=after+(R(2)?1:-1)*ri(15,70);if(J<100)J=after+ri(15,70);
+    var w=after>J?nm:nm2;
+    return mcQ(nm+'\'s train has <b>'+P2+'</b> people. <b>'+off2+'</b> get off and <b>'+on2+'</b> get on. '+nm2+'\'s train has <b>'+J+'</b> people. Whose train has more people now?',w+'\'s train',[(w===nm?nm2:nm)+'\'s train','They are the same'],
+      {key:'wh'+P2+off2+on2+J,why:nm+'\'s train: '+P2+' − '+off2+' = '+(P2-off2)+', then + '+on2+' = '+after+'. '+after+(after>J?' > ':' < ')+J+'.',hint:'Work out '+nm+'\'s train first, in two steps. Then compare.'});
+  }));
+}});
+var HW_MODS=[];HW.groups.forEach(function(g){HW_MODS=HW_MODS.concat(g.mods);});
+
+/* small pictures for the mission cards */
+function hwArt(id){
+  var a={
+   "hw-quiz24":'<svg viewBox="0 0 120 92"><g class="hwbob"><circle cx="60" cy="46" r="38" fill="#FFD84A" stroke="'+HC+'" stroke-width="3"/><text x="60" y="55" font-size="22" text-anchor="middle" font-weight="800" fill="'+HC+'">×2 ×4</text></g></svg>',
+   "hw-x8":'<svg viewBox="-50 -50 100 100">'+hOcto(0,-4,'#B796E8',0)+'</svg>',
+   "hw-split4":'<svg viewBox="0 0 120 92">'+[0,1,2].map(function(r){return [0,1,2,3].map(function(c){return '<circle cx="'+(22+c*22+(c>1?12:0))+'" cy="'+(22+r*24)+'" r="8" fill="'+(c>1?'#F28B6B':'#6EB6F0')+'" stroke="'+HC+'" stroke-width="2"/>';}).join('');}).join('')+'</svg>',
+   "hw-split8":'<svg viewBox="0 0 160 92">'+[0,1,2].map(function(r){return [0,1,2,3,4,5,6,7].map(function(c){return '<circle cx="'+(14+c*17+(c>3?10:0))+'" cy="'+(22+r*24)+'" r="6.5" fill="'+(c>3?'#F28B6B':'#6EB6F0')+'" stroke="'+HC+'" stroke-width="1.8"/>';}).join('');}).join('')+'</svg>',
+   "hw-apt":'<svg viewBox="-100 -175 200 190">'+hBuilding(0,0,[[1],[0,3],[2]],0)+'</svg>',
+   "hw-zoo":'<svg viewBox="-60 -30 120 60">'+hBear(-22,0,'#8A6A45',0)+hBear(22,0,'#F4F1EA',0.2)+'</svg>',
+   "hw-market":'<svg viewBox="-60 -40 120 80">'+hBasket(0,0,'',"#F2634B",0)+'</svg>',
+   "hw-subway":'<svg viewBox="-66 -44 132 76">'+hTrainCar(0,0,null,'#F7B955')+'</svg>'
+  };return a[id]||'';
+}
+function hwDaysTo(d){return dayNum(d)-dayNum(todayKey());}
+function hwBanner(){
+  var q=hwDaysTo(HW.quiz.d),alert=q===0?'Quiz TODAY: ×2 and ×4':q===1?'Quiz TOMORROW: ×2 and ×4':q>1&&q<=6?'Quiz in '+q+' days: ×2 and ×4':'',learned=store.get("hwLearned",{}),nl=0;
+  HW_MODS.forEach(function(id){if(learned&&learned[id])nl++;});
+  return '<button class="hwban sticker" id="hwBtn" type="button"><span class="art">'+hwArt("hw-x8").replace('<svg','<svg aria-hidden="true"')+'</span><span class="tx">'+
+    '<span class="nm">This Week\'s Homework</span><span class="tg">'+HW_MODS.length+' missions with moving pictures · '+nl+' learned so far</span>'+(alert?'<span class="alert">'+alert+'</span>':'')+'</span></button>';
+}
+function renderHW(noFocus){
+  var s=ST[cur],sty='style="--c:var(--nums);--w:var(--nums-w)"',learned=store.get("hwLearned",{}),q=hwDaysTo(HW.quiz.d),due=hwDaysTo(HW.due);
+  if(!learned||typeof learned!=="object")learned={};
+  var line=q===1?'Your quiz is tomorrow! Start with the Quiz Warm-up. You can do it!':q===0?'Quiz day! One quick warm-up, then you are ready.':'Pick a mission. Tap Learn it to watch the lesson, then Practice!';
+  var html='<div '+sty+' class="hwhub"><button class="back" id="back" type="button">&larr; Back to the workshop</button>'+
+    '<div class="sthead"><span class="ic">'+iconSvg("nums")+'</span><h2 id="sTop" tabindex="-1">'+esc(HW.title)+'</h2></div>'+
+    '<div class="hello" style="margin-top:8px"><div class="mas alive">'+mascot("think",92)+'</div><div class="bubble" aria-live="polite" style="font-size:clamp(18px,4.2vw,23px)">'+esc(line)+'</div></div>'+
+    '<div class="chips">'+(q>=0?'<span class="hwchip'+(q<=1?' hot':'')+'">'+(q===0?'Today':q===1?'Tomorrow':'In '+q+' days')+': '+esc(HW.quiz.t)+'</span>':'')+
+    '<span class="hwchip">'+esc(HW.dates)+'</span>'+(due>=0?'<span class="hwchip">Hand in: Monday Jan 4</span>':'')+'</div>';
+  var idx=0;
+  HW.groups.forEach(function(g){
+    html+='<section class="hwgrp panel"><h3>'+esc(g.name)+'</h3><p class="sub">'+esc(g.sub)+'</p><div class="hwgrid">'+g.mods.map(function(id){
+      var m=MODS[id],sk=skillOf(id),ln=!!learned[id],isQ=id==="hw-quiz24"&&q>=0;
+      return '<div class="hwm'+(isQ?' quiz':'')+'" style="--i:'+(idx++)+'">'+(isQ?'<span class="rib">'+(q===0?'Quiz today!':q===1?'Quiz tomorrow!':'Quiz soon')+'</span>':'')+
+        '<div class="art" aria-hidden="true">'+hwArt(id)+'</div><h4>'+esc(m.t)+'</h4><div class="ref">'+esc(HWREF[id]||'')+'</div>'+
+        '<div class="st8">'+(ln?'<span class="ok">'+tickSvg()+' Learned</span>':'<span class="tag ok">New</span>')+(sk.rounds?lvlDots(sk.lvl)+'<span>'+sk.rounds+' round'+(sk.rounds>1?'s':'')+'</span>':'')+'</div>'+
+        '<div class="bt"><button class="btn sm'+(ln?' alt':'')+'" type="button" data-learn="'+id+'">'+(ln?'Watch again':'Learn it')+'</button>'+
+        '<button class="btn sm'+(ln?'':' alt')+'" type="button" data-prac="'+id+'">Practice</button></div></div>';}).join('')+'</div></section>';
+  });
+  html+='<p style="color:var(--ink2);font-size:16px;margin-top:22px">Practice uses look-alike problems with different numbers, so the real sheet is still yours to do. Finishing a round here also earns today\'s Numbers star.</p></div>';
+  elSt.innerHTML=html;
+  if(!noFocus&&!elSt.hidden)focusTop("#sTop");
+  document.getElementById("back").addEventListener("click",goHome);
+  [].forEach.call(elSt.querySelectorAll("[data-learn]"),function(b){b.addEventListener("click",function(){startMod(b.getAttribute("data-learn"),true);});});
+  [].forEach.call(elSt.querySelectorAll("[data-prac]"),function(b){b.addEventListener("click",function(){startMod(b.getAttribute("data-prac"),false);});});
+}
+function openHW(){leaveRound();cur=ST.map(function(s){return s.id;}).indexOf("nums");smode="hw";SFX.pop();renderStation(true);show("station");}
+function hwKey(){
+  return '<div class="hwkey"><h3>Homework answer key</h3><p>For checking only. Let him do the sheet first, then check together and ask him to explain any he missed. The page practises with different numbers on purpose.</p>'+
+  '<h3>Greek Math HW 16 (due Mon Jan 4) · quiz on ×2 and ×4 on Tue Dec 15</h3><div class="tbl"><table><tbody>'+
+  '<tr><td class="q">Άσκηση 1α</td><td>3×8=24 · 9×8=72 · 1×8=8 · 7×8=56 · 4×8=32 · 10×8=80 · 2×8=16</td></tr>'+
+  '<tr><td class="q">Άσκηση 1β</td><td>8 (64) · 2 (16) · 7 (56) · 0 (0) · 10 (80) · 3 (24) · 5 (40)</td></tr>'+
+  '<tr><td class="q">2α (4 = 2+2)</td><td>8×4: 16+16=32 · 3×4: 6+6=12 · 10×4: 20+20=40 · 6×4: 12+12=24 · 2×4: 4+4=8</td></tr>'+
+  '<tr><td class="q">2β (4 = 5−1)</td><td>7×4: 35−7=28 · 2×4: 10−2=8 · 9×4: 45−9=36 · 4×4: 20−4=16 · 6×4: 30−6=24</td></tr>'+
+  '<tr><td class="q">3α (8 = 4+4)</td><td>8×8: 32+32=64 · 3×8: 12+12=24 · 10×8: 40+40=80 · 6×8: 24+24=48 · 2×8: 8+8=16</td></tr>'+
+  '<tr><td class="q">3β (8 = 10−2)</td><td>7×8: 70−14=56 · 2×8: 20−4=16 · 9×8: 90−18=72 · 4×8: 40−8=32 · 6×8: 60−12=48</td></tr></tbody></table></div>'+
+  '<h3>American Math HW 17 · Performance Tasks</h3><div class="tbl"><table><tbody>'+
+  '<tr><td class="q">Task 1 #1</td><td>Any 1▢9: 109, 119, 129 … 199</td></tr>'+
+  '<tr><td class="q">#2</td><td>His #1 answer + 100, so 2▢9 (e.g. 119 → 219)</td></tr>'+
+  '<tr><td class="q">#3</td><td>450 &gt; Erik\'s number (e.g. 450 &gt; 219), because 4 hundreds &gt; 2 hundreds</td></tr>'+
+  '<tr><td class="q">#4</td><td>Quick picture: 5 hundred squares, 1 ten stick, 3 ones</td></tr>'+
+  '<tr><td class="q">#5</td><td>523 · 500 + 20 + 3 · five hundred twenty-three</td></tr>'+
+  '<tr><td class="q">#6</td><td>110, 120, 130</td></tr>'+
+  '<tr><td class="q">Task 2 #1</td><td>Any pair making 12, e.g. 5 brown + 7 white; 5 + 7 = 12</td></tr>'+
+  '<tr><td class="q">#2</td><td>3 × 3 array; 3 + 3 + 3 = 9; 9 cages</td></tr>'+
+  '<tr><td class="q">#3 / #4</td><td>13 − 8 = 5 inside · 8 − 5 = 3 more outside</td></tr>'+
+  '<tr><td class="q">#5</td><td>7 odd (pairs leave 1 over) · 2 even (one pair, none left) · 5 odd (1 left over)</td></tr>'+
+  '<tr><td class="q">Task 3 #1 / #2</td><td>32 − 13 = 19 · 32 − 15 = 17</td></tr>'+
+  '<tr><td class="q">#3</td><td>47 + 24 + 13 = 84 (47 + 13 = 60, + 24 = 84; you can add in any order)</td></tr>'+
+  '<tr><td class="q">#4</td><td>11 + 18 = 29; 33 − 29 = 4 cups</td></tr>'+
+  '<tr><td class="q">#5 / #6</td><td>11 + 17 + 12 + 18 = 58 jars · 17 − 11 = 6 more</td></tr>'+
+  '<tr><td class="q">Task 4 #1 / #2</td><td>382 + 144 = 526 · 382 − 144 = 238</td></tr>'+
+  '<tr><td class="q">#3</td><td>Carlos: 382 − 240 = 142, + at least 105 = at least 247, more than 144</td></tr>'+
+  '<tr><td class="q">#4</td><td>135 and 163 (= 298, no column reaches 10)</td></tr>'+
+  '<tr><td class="q">#5</td><td>358 − 163 = 195 (trade 1 hundred for 10 tens)</td></tr></tbody></table></div>'+
+  '<h3>Things a 2nd-grade teacher would watch for</h3><ul>'+
+  '<li>Task 1 #1 and Task 2 #1 have many right answers. Praise any answer that fits the rule.</li>'+
+  '<li>"Explain" and "draw a quick picture" questions need a sentence or drawing, not just a number. The page\'s explain questions show what a good reason sounds like.</li>'+
+  '<li>Task 4 #3 says "at least 105". Any number from 105 up works, and Carlos still wins.</li>'+
+  '<li>Fridays: Sumdog and any pending Freckle lessons are on the school apps, not here.</li></ul></div>';
+}
+
 /* ---------- what is on offer ---------- */
 /* Four stations. Every one is played on the screen: the lesson, the story, the pictures, the
    puzzle and the questions are all inside the page. Each station holds several activities;
@@ -2426,7 +3101,7 @@ function show(v){
   window.scrollTo(0,0);
   focusTop(v==="home"?"#hTop":v==="station"?"#sTop":v==="album"?"#aTop":"#gTop");
 }
-function leaveRound(){clearRT();quiet();RS=null;smode="pick";}
+function leaveRound(){var hw=!!(RS&&RS.mod&&RS.mod.hw);clearRT();quiet();RS=null;smode=hw?"hw":"pick";}
 function goHome(){leaveRound();renderHome(true);show("home");}
 function greetingWord(){var h=new Date().getHours();return h<12?"Good morning":h<18?"Good afternoon":"Good evening";}
 
@@ -2518,6 +3193,7 @@ function renderHome(anim){
    '<div class="week panel"><div class="ico">'+chestSvg(earned)+'</div><div class="tx"><b>'+(earned?'Treasure earned: ':'Treasure: ')+esc(reward)+'</b>'+
    '<small>'+(earned?'Tell a grown-up!':starsNow+' of '+tgt+' stars')+'</small>'+
    '<div class="bar" role="progressbar" aria-label="Stars toward the treasure" aria-valuemin="0" aria-valuemax="'+tgt+'" aria-valuenow="'+Math.min(starsNow,tgt)+'"><i style="transform:scaleX('+Math.min(1,starsNow/tgt).toFixed(3)+')"></i></div></div></div>'+
+   hwBanner()+
    '<div class="grid'+(anim?' in':'')+'">'+cards+'</div>'+
    (finished?'<div class="endday panel">Today is done. Go and play!</div>':'')+
    '<button class="gate" id="gate" type="button">for grown-ups</button>';
@@ -2534,6 +3210,7 @@ function renderHome(anim){
     });
   });
   document.getElementById("albumBtn").addEventListener("click",function(){SFX.pop();renderAlbum();show("album");});
+  document.getElementById("hwBtn").addEventListener("click",openHW);
   document.getElementById("snd").addEventListener("click",function(){store.set("mute",!store.get("mute",false));renderHome(false);SFX.pop();});
   bindGate();
 }
@@ -2544,8 +3221,8 @@ function modCard(id,si){
   return '<button class="opt mod sticker" data-m="'+id+'" type="button"><b>'+esc(m.t)+'</b><span class="d">'+esc(m.d)+'</span>'+
     '<span class="tags">'+(m.noLevel?'':lvlDots(sk.lvl))+'<span class="tag">'+clockSvg()+' about '+ST[si].mins+' min</span>'+(isNew?'<span class="tag ok">New</span>':'')+'</span></button>';
 }
-function startMod(id){
-  var m=MODS[id];if(!m)return;
+function startMod(id,learn){
+  var m=MODS[id];if(!m)return;HWL=!!(learn&&m.hw);
   var si=ST.map(function(s){return s.id;}).indexOf(m.station);if(si>=0)cur=si;
   quiet();startRound(id);smode="round";SFX.boop();renderStation(true);window.scrollTo(0,0);
 }
@@ -2585,6 +3262,7 @@ function summaryHtml(s){
     '<div class="row" style="margin-top:12px"><button class="link" id="home2" type="button">Back to the workshop</button></div>';
 }
 function renderStation(noFocus){
+  if(smode==="hw"){renderHW(noFocus);return;}
   var s=ST[cur],k=todayKey(),d=doneOn(k,s.id),sty='style="--c:var(--'+s.c+');--w:var(--'+s.c+'-w)"';
   var html='<div '+sty+'>',lineMood="think",line="Which one sounds fun?";
   if(smode==="round"&&RS){
@@ -2707,7 +3385,7 @@ function restoreFrom(txt){
   for(k in KEYS)if(Object.prototype.hasOwnProperty.call(o.data,k)){store.set(k,fit(o.data[k],KEYS[k]));n++;}
   return n>0;
 }
-var G_TABS=["Today","Progress","Records","Settings","Backup and help"];
+var G_TABS=["Today","Homework key","Progress","Records","Settings","Backup and help"];
 
 /* ---------- progress: what he can do, per activity ---------- */
 function pct(a,b){return b?Math.round(100*a/b):0;}
@@ -2717,6 +3395,8 @@ function progRows(){
   ST.forEach(function(s){
     s.mods.forEach(function(id){var m=MODS[id];if(!m)return;var sk=skillOf(id);out.push({st:s,m:m,sk:sk,pct:pct(sk.ok,sk.n)});});
   });
+  var ns=ST.filter(function(s){return s.id==="nums";})[0];
+  HW_MODS.forEach(function(id){var m=MODS[id],sk=skillOf(id);if(m&&sk.rounds)out.push({st:ns,m:m,sk:sk,pct:pct(sk.ok,sk.n)});});
   return out;
 }
 function spark(h){
@@ -2828,7 +3508,7 @@ function renderGrown(){
    '<div class="row" style="margin-top:12px"><button class="btn sm alt" id="rsGo" type="button">Restore</button><span class="said" id="rsMsg" role="status"></span></div>';
 
   var paneProgress=progressPane();
-  var panes=[paneToday,paneProgress,paneRecords,paneSettings,paneHelp];
+  var panes=[paneToday,hwKey(),paneProgress,paneRecords,paneSettings,paneHelp];
   elG.innerHTML=
    '<button class="back" id="gback" type="button">&larr; Back to the workshop</button>'+
    '<h2 id="gTop" tabindex="-1">For grown-ups</h2>'+

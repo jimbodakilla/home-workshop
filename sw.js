@@ -1,6 +1,6 @@
 /* Keeps the workshop working with no wifi. The page is fetched fresh whenever there
    is a connection, and the saved copy is used when there is none. Fonts are kept after the first online visit. */
-var V = "workshop-v2";
+var V = "workshop-v3";
 var SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", function (e) {
